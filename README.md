@@ -10,7 +10,7 @@ menu bar) and as the browser-tab favicon (fixed colors, since favicons
 can't reference the page's own light/dark tokens).
 
 A small tag sits next to the wordmark in the menu bar, reading the
-current [`VERSION`](VERSION) (`v1.6.21` as of this line) — this
+current [`VERSION`](VERSION) (`v1.6.36` as of this line) — this
 merge's own version, distinct from any individual source repo's (the
 vendored `threat-detection/` source already has its own `VERSION`/
 `CHANGELOG.md`, tracking that upstream project independently). Cat Scan
@@ -5081,6 +5081,60 @@ own toggle behavior is unaffected, and there's no sideways scroll at
 `1.6.35` (PATCH - two new reference lookups added to the SQL Audit tab,
 decoding the `class_type` and `action_id` fields of a SQL Server Audit
 record).
+
+Cloud Logs' detail view gains a **Diagnostic settings export** section:
+for every one of the 946 categories, what one exported record looks like
+on the wire when the category is sent to a Storage account or an Event
+Hub (or, for the non-diagnostic-settings sources, the equivalent native
+export: the Defender XDR Streaming API, the Office 365 Management Activity
+API, Azure DevOps audit streaming, GitHub audit-log streaming). That's the
+raw JSON shape, not the Log Analytics table shape, which renames and
+flattens fields. Each row gets the export mechanism, storage-account blob
+path, Event Hub body wrapper, one sample record (fictional values), its
+field list, notes, and sources, in a new
+`windows/data/cloud_logs_export_samples.json`. The page fetches it lazily
+when a detail view opens, the same way AWS Events and Other Events load
+their data, so `index.html` doesn't grow by 3 MB.
+
+Every row carries an honest evidence level, shown as a badge:
+`documented_sample` (127 rows: Microsoft or the product vendor publishes
+an example exported record), `documented_schema` (109: a published field
+list, but no full sample), or `inferred` (710: built from the Azure
+Monitor common resource-log envelope plus the Log Analytics table's
+columns; field names, casing and nesting unverified). The inferred
+majority is the finding rather than a gap in the effort: Microsoft
+publishes wire-format samples for a small minority of categories, and
+some it used to publish (the Entra ID sign-in/audit export samples, the
+Azure Data Explorer ones) have since been retired. Researched per
+resource type against learn.microsoft.com and Microsoft's own generated
+supported-logs/table reference. Rows corroborated only by third-party
+material stay `inferred`, with the notes saying so; that covers the AKS
+control-plane categories, whose only full samples are in a SIEM vendor's
+integration docs.
+
+Wire quirks the research turned up are recorded in each row's notes, for
+example: IoT Hub, Stream Analytics, Chaos Studio and Log Analytics query
+audit send `properties` as a JSON-encoded string, not an object; Event
+Hubs, Service Bus, Event Grid failure logs and Notification Hubs records
+have no `properties` wrapper at all; Application Gateway v2 and the
+Application Gateway for Containers firewall log use `timeStamp`, not
+`time`; Front Door and Purview send numbers as strings; AKS
+`properties.log` holds the audit event as a string that needs a second
+parse; and SQL auditing to a Storage account writes `.xel` files, not
+`PT1H.json`. The research also flagged catalogue rows that aren't a
+diagnostic-settings record of their own: the `allLogs`/`audit` category
+groups, HDInsight, Azure Stack HCI, Azure Arc machines/data services, the
+`Transaction` metric category, NSG flow logs (Network Watcher, storage
+only), plus retired or legacy services (PostgreSQL/MySQL Single Server,
+MariaDB, classic NSG, Load Balancer probe health). Those rows are kept in
+the catalogue as they were; their export section explains the situation
+instead of inventing a record shape.
+
+`tools/build_cloud_logs.py --check` (already run by CI) now also fails if
+the samples file stops being row-aligned with `cloud_logs.csv` (same
+order, same `resource_type` + `category` at each position), so adding,
+removing, or reordering a catalogue row without updating its export
+sample is caught before merge.
 
 ## Structure
 
