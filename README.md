@@ -10,7 +10,7 @@ menu bar) and as the browser-tab favicon (fixed colors, since favicons
 can't reference the page's own light/dark tokens).
 
 A small tag sits next to the wordmark in the menu bar, reading the
-current [`VERSION`](VERSION) (`v1.6.36` as of this line) — this
+current [`VERSION`](VERSION) (`v1.7.0` as of this line) — this
 merge's own version, distinct from any individual source repo's (the
 vendored `threat-detection/` source already has its own `VERSION`/
 `CHANGELOG.md`, tracking that upstream project independently). Cat Scan
@@ -5136,6 +5136,44 @@ order, same `resource_type` + `category` at each position), so adding,
 removing, or reordering a catalogue row without updating its export
 sample is caught before merge.
 
+`1.7.0` (MINOR - a new Coverage matrices tab in Microsoft Events, plus
+seven new Cloud Logs columns, both imported from the
+[Environment log-collection baseline](https://adamliq.github.io/microsoftcloud-trace/environment-log-collection-baseline-v32.html)
+(v32)). The baseline page mixes three things, handled three ways:
+
+- **Its Azure diagnostic-settings catalogue** (214 resource types, 830
+  categories) became columns on the existing Cloud Logs rows rather than
+  new rows: every one of the 830 matched an existing
+  `resource_type` + `category` exactly, with no conflicting values. Each
+  matched row gains its Log Analytics table, the "costs to export" flag
+  (Yes on 560 of 830), the Azure portal service and portal categories,
+  the portal click-path to Diagnostic settings, how the baseline mapped
+  the resource type to that portal service, and the baseline's
+  retired/preview/prerequisite note. The detail view shows them (the
+  portal path under "Where to enable it", flagged as unverified guidance
+  whenever the mapping wasn't an exact resource-type match), and the
+  Export checklist grows from fifteen fields to twenty-two.
+- **Its 26 per-platform evidence-source matrices** (2,651 populated cells)
+  are a different shape from Cloud Logs (platform scope × evidence source,
+  with coverage and validation guidance per cell), so they got their own
+  tab, next to Cloud logs, rather than being forced into
+  `cloud_logs.csv`: a platform picker, a search that highlights matching
+  cells and moves to the first platform with a match, a sticky-header
+  matrix, and a cell detail with its coverage, validation, scope note,
+  references, and its resource types as links into Cloud logs (filtered
+  to that resource type). Going the other way, a Cloud logs detail view
+  lists the matrix scopes whose guidance names that row's resource type,
+  each evidence source linking straight to its cell. Loaded lazily from
+  `windows/data/coverage_matrices.json`, like the export samples.
+- **Its planning tool** (per-environment requirements, verification
+  status, profiles, import/export) stays on the baseline page; the
+  Coverage matrices tab links to it rather than duplicating it.
+
+`tools/import_log_collection_baseline.py` does both imports from a saved
+copy of the baseline page (it reads the page's embedded `baselineData`
+object), so a newer baseline version can be pulled in by rerunning it,
+then `tools/build_cloud_logs.py`.
+
 ## Structure
 
 - `index.html` — the merged lookup page described above.
@@ -5153,6 +5191,11 @@ sample is caught before merge.
     156 rows apart before the `1.5.8` reconciliation below. `--check`
     exits non-zero instead of writing anything if the three are out of
     sync — what CI runs on every PR.
+  - `tools/import_log_collection_baseline.py` — imports the Environment
+    log-collection baseline page's embedded data: seven
+    `windows/data/cloud_logs.csv` columns (joined on `resource_type` +
+    `category`) and `windows/data/coverage_matrices.json`. Run it on a
+    saved copy of the page, then `tools/build_cloud_logs.py`.
   - `tools/check_syntax.js` — parses every inline `<script>` block in
     `index.html` with `new Function()` to catch a syntax error before
     it ships. The same check every PR this project has had was running

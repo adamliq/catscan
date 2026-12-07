@@ -48,7 +48,11 @@ DATA_DECL = 'const DATA = '
 FIELDNAMES = ['platform', 'area', 'resource_type', 'category', 'description',
               'severity_notes', 'config_location', 'cim_mapping', 'nist_800_53_au',
               'windows_equivalent', 'azure_service_category', 'azure_service_name',
-              'recommended_abbreviation', 'resource_provider_namespace', 'resource_type_name']
+              'recommended_abbreviation', 'resource_provider_namespace', 'resource_type_name',
+              # From the Environment log-collection baseline; see
+              # tools/import_log_collection_baseline.py.
+              'log_analytics_table', 'export_cost', 'portal_service', 'portal_categories',
+              'portal_path', 'portal_match_method', 'portal_notes']
 
 
 def load_csv_rows():
