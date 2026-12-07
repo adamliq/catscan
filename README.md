@@ -10,7 +10,7 @@ menu bar) and as the browser-tab favicon (fixed colors, since favicons
 can't reference the page's own light/dark tokens).
 
 A small tag sits next to the wordmark in the menu bar, reading the
-current [`VERSION`](VERSION) (`v1.7.0` as of this line) — this
+current [`VERSION`](VERSION) (`v1.7.1` as of this line) — this
 merge's own version, distinct from any individual source repo's (the
 vendored `threat-detection/` source already has its own `VERSION`/
 `CHANGELOG.md`, tracking that upstream project independently). Cat Scan
@@ -5173,6 +5173,35 @@ seven new Cloud Logs columns, both imported from the
 copy of the baseline page (it reads the page's embedded `baselineData`
 object), so a newer baseline version can be pulled in by rerunning it,
 then `tools/build_cloud_logs.py`.
+
+`1.7.1` (PATCH - a fix-up pass over every Cloud Logs row, export sample
+and coverage-matrix cell, iterated until an automated audit came back
+clean):
+
+- Markdown backticks stripped from five category names and four
+  `config_location` paths (`` `PostgreSQLLogs` `` and similar, on the
+  retired PostgreSQL Single Server and classic NSG rows). The baseline
+  importer now ignores backticks when joining, since the baseline page
+  carries the same stray backticks.
+- `resource_provider_namespace`/`resource_type_name` are now blank on the
+  15 rows whose non-ARM label merely contains a slash
+  (`SharePoint Online / OneDrive` was being "split" into a namespace of
+  `SharePoint Online `), so populated on 863 rows, not 878.
+- Export samples: 147 random-looking GUIDs (correlation, workspace,
+  agent and request IDs, some taken from third-party sample material)
+  replaced with obvious placeholders, keeping only well-known public
+  Microsoft IDs (the Azure portal's app ID, built-in policy, role and
+  Defender assessment IDs); a real consumer email domain replaced with
+  `contoso.com`; 18 truncated `"Name": "contoso-"` values (App Insights,
+  AVD, Entra Domain Services DNS) given realistic names; four `file://`
+  sources pointing at a local checkout replaced with this repo's GitHub
+  URL; two dead source links replaced or removed (Azure Maps has no
+  supported-logs page at all, and the Operator Nexus storage-appliance
+  page moved).
+- All 1,100 distinct source and reference URLs were fetched. Only one
+  link in the imported coverage matrices is dead (an Alerts Management
+  REST API page); the importer drops it until the baseline itself is
+  corrected.
 
 ## Structure
 

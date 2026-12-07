@@ -414,7 +414,7 @@
      "recommendationCategory": "Security",
      "recommendationImpact": "High",
      "recommendationRisk": "None",
-     "recommendationType": "e2e1fa6c-8da1-4e6b-8f8d-3a5a6d1b1e2f",
+     "recommendationType": "f0000000-0000-4000-8000-45a949aa2e91",
      "recommendationName": "Enable disk encryption",
      "eventCategory": "Recommendation"
     }
@@ -715,14 +715,14 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "<null>",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "admin@contoso.com",
     "Level": 4,
     "location": "US",
     "properties": {
      "id": "Directory_8c2f4a1e-0000-4000-8000-0000000000dd_ABCDE_123456789",
      "category": "GroupManagement",
-     "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+     "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
      "result": "success",
      "resultReason": "",
      "activityDisplayName": "Add member to group",
@@ -856,7 +856,7 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "203.0.113.10",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "Jane Doe",
     "Level": 4,
     "location": "US",
@@ -889,7 +889,7 @@
       }
      },
      "mfaDetail": {},
-     "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+     "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
      "conditionalAccessStatus": "notApplied",
      "appliedConditionalAccessPolicies": [],
      "originalRequestId": "9d8c7b6a-0000-4000-8000-0000000000aa",
@@ -1369,7 +1369,7 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "203.0.113.10",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "Jane Doe",
     "Level": 4,
     "location": "US",
@@ -1402,7 +1402,7 @@
       }
      },
      "mfaDetail": {},
-     "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+     "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
      "conditionalAccessStatus": "notApplied",
      "appliedConditionalAccessPolicies": [],
      "originalRequestId": "9d8c7b6a-0000-4000-8000-0000000000aa",
@@ -1832,7 +1832,7 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "203.0.113.40",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "contoso-automation",
     "Level": 4,
     "location": "US",
@@ -1845,7 +1845,7 @@
      "status": {
       "errorCode": 0
      },
-     "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+     "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
      "conditionalAccessStatus": "notApplied",
      "location": {
       "city": "Amsterdam",
@@ -2040,7 +2040,7 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "10.0.0.5",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "vm-contoso-01",
     "Level": 4,
     "location": "US",
@@ -2053,7 +2053,7 @@
      "status": {
       "errorCode": 0
      },
-     "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+     "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
      "conditionalAccessStatus": "notApplied",
      "location": {
       "city": "Amsterdam",
@@ -2259,7 +2259,7 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "",
     "Level": 4,
     "location": "US",
@@ -2429,7 +2429,7 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "203.0.113.10",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "Jane Doe",
     "Level": 4,
     "location": "US",
@@ -2462,7 +2462,7 @@
       }
      },
      "mfaDetail": {},
-     "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+     "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
      "conditionalAccessStatus": "notApplied",
      "appliedConditionalAccessPolicies": [],
      "originalRequestId": "9d8c7b6a-0000-4000-8000-0000000000aa",
@@ -2697,7 +2697,7 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "Jane Doe",
     "Level": 4,
     "location": "US",
@@ -2792,7 +2792,7 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "Jane Doe",
     "Level": 4,
     "location": "US",
@@ -2893,14 +2893,14 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "Jane Doe",
     "Level": 4,
     "location": "US",
     "properties": {
      "id": "6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b",
      "requestId": "9d8c7b6a-0000-4000-8000-0000000000aa",
-     "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+     "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
      "riskEventType": "unfamiliarFeatures",
      "riskState": "atRisk",
      "riskLevel": "medium",
@@ -3052,14 +3052,14 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "Jane Doe",
     "Level": 4,
     "location": "US",
     "properties": {
      "id": "6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2a1b0c9d8e7f6a5b",
      "requestId": "9d8c7b6a-0000-4000-8000-0000000000aa",
-     "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+     "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
      "riskEventType": "investigationsThreatIntelligence",
      "riskState": "atRisk",
      "riskLevel": "medium",
@@ -3217,7 +3217,7 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "203.0.113.40",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "",
     "Level": 4,
     "location": "US",
@@ -3422,14 +3422,14 @@
     "resultDescription": "",
     "durationMs": 0,
     "callerIpAddress": "<null>",
-    "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+    "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
     "identity": "admin@contoso.com",
     "Level": 4,
     "location": "US",
     "properties": {
      "id": "Directory_8c2f4a1e-0000-4000-8000-0000000000dd_ABCDE_123456789",
      "category": "AttributeManagement",
-     "correlationId": "5c1b7a8e-2f3d-4b6a-9c0e-1d2e3f4a5b6c",
+     "correlationId": "f0000000-0000-4000-8000-c54604dfb7ea",
      "result": "success",
      "resultReason": "",
      "activityDisplayName": "Update attribute values assigned to a user",
@@ -3700,8 +3700,8 @@
          "type": "User"
         }
        ],
-       "roleAssignmentId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
-       "roleDefinitionId": "11bb11bb-cc22-dd33-ee44-55ff55ff55ff",
+       "roleAssignmentId": "f0000000-0000-4000-8000-afff370b91d4",
+       "roleDefinitionId": "f0000000-0000-4000-8000-d8abcf2160c7",
        "reason": "Policy",
        "result": "Granted",
        "type": "RBAC"
@@ -3890,8 +3890,8 @@
          "type": "User"
         }
        ],
-       "roleAssignmentId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
-       "roleDefinitionId": "11bb11bb-cc22-dd33-ee44-55ff55ff55ff",
+       "roleAssignmentId": "f0000000-0000-4000-8000-afff370b91d4",
+       "roleDefinitionId": "f0000000-0000-4000-8000-d8abcf2160c7",
        "reason": "Policy",
        "result": "Granted",
        "type": "RBAC"
@@ -4080,8 +4080,8 @@
          "type": "User"
         }
        ],
-       "roleAssignmentId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
-       "roleDefinitionId": "11bb11bb-cc22-dd33-ee44-55ff55ff55ff",
+       "roleAssignmentId": "f0000000-0000-4000-8000-afff370b91d4",
+       "roleDefinitionId": "f0000000-0000-4000-8000-d8abcf2160c7",
        "reason": "Policy",
        "result": "Granted",
        "type": "RBAC"
@@ -5294,7 +5294,7 @@
     "operationName": "Microsoft.ContainerService/managedClusters/diagnosticLogs/Read",
     "properties": {
      "pod": "kube-apiserver-57b5944b45-94w49",
-     "log": "{\"kind\":\"Event\",\"apiVersion\":\"audit.k8s.io/v1\",\"level\":\"Metadata\",\"auditID\":\"10e60f03-0635-429b-b324-315166f249cc\",\"stage\":\"ResponseComplete\",\"requestURI\":\"/api/v1/namespaces/default/pods\",\"verb\":\"list\",\"user\":{\"username\":\"alice@contoso.com\",\"groups\":[\"system:authenticated\"]},\"sourceIPs\":[\"203.0.113.10\"],\"userAgent\":\"kubectl/v1.30.0\",\"objectRef\":{\"resource\":\"pods\",\"namespace\":\"default\",\"apiVersion\":\"v1\"},\"responseStatus\":{\"metadata\":{},\"code\":200},\"requestReceivedTimestamp\":\"2026-11-02T14:05:30.988453Z\",\"stageTimestamp\":\"2026-11-02T14:05:30.994988Z\",\"annotations\":{\"authorization.k8s.io/decision\":\"allow\",\"authorization.k8s.io/reason\":\"\"}}\n",
+     "log": "{\"kind\":\"Event\",\"apiVersion\":\"audit.k8s.io/v1\",\"level\":\"Metadata\",\"auditID\":\"f0000000-0000-4000-8000-2d8109a006d7\",\"stage\":\"ResponseComplete\",\"requestURI\":\"/api/v1/namespaces/default/pods\",\"verb\":\"list\",\"user\":{\"username\":\"alice@contoso.com\",\"groups\":[\"system:authenticated\"]},\"sourceIPs\":[\"203.0.113.10\"],\"userAgent\":\"kubectl/v1.30.0\",\"objectRef\":{\"resource\":\"pods\",\"namespace\":\"default\",\"apiVersion\":\"v1\"},\"responseStatus\":{\"metadata\":{},\"code\":200},\"requestReceivedTimestamp\":\"2026-11-02T14:05:30.988453Z\",\"stageTimestamp\":\"2026-11-02T14:05:30.994988Z\",\"annotations\":{\"authorization.k8s.io/decision\":\"allow\",\"authorization.k8s.io/reason\":\"\"}}\n",
      "stream": "stdout",
      "containerID": "5aeef33b3cfdafa517d8e1d8c4fe4e08901d99958bc6ad3ca5c74891120a0c44"
     },
@@ -5343,7 +5343,7 @@
     "operationName": "Microsoft.ContainerService/managedClusters/diagnosticLogs/Read",
     "properties": {
      "pod": "kube-apiserver-57b5944b45-94w49",
-     "log": "{\"kind\":\"Event\",\"apiVersion\":\"audit.k8s.io/v1\",\"level\":\"RequestResponse\",\"auditID\":\"2fe81725-6f88-417a-ae6f-ddb634e3c0ee\",\"stage\":\"ResponseComplete\",\"requestURI\":\"/api/v1/namespaces/default/configmaps\",\"verb\":\"create\",\"user\":{\"username\":\"alice@contoso.com\",\"groups\":[\"system:authenticated\"]},\"sourceIPs\":[\"203.0.113.10\"],\"objectRef\":{\"resource\":\"configmaps\",\"namespace\":\"default\",\"name\":\"app-config\",\"apiVersion\":\"v1\"},\"responseStatus\":{\"metadata\":{},\"code\":201}}\n",
+     "log": "{\"kind\":\"Event\",\"apiVersion\":\"audit.k8s.io/v1\",\"level\":\"RequestResponse\",\"auditID\":\"f0000000-0000-4000-8000-1a6f908d4a22\",\"stage\":\"ResponseComplete\",\"requestURI\":\"/api/v1/namespaces/default/configmaps\",\"verb\":\"create\",\"user\":{\"username\":\"alice@contoso.com\",\"groups\":[\"system:authenticated\"]},\"sourceIPs\":[\"203.0.113.10\"],\"objectRef\":{\"resource\":\"configmaps\",\"namespace\":\"default\",\"name\":\"app-config\",\"apiVersion\":\"v1\"},\"responseStatus\":{\"metadata\":{},\"code\":201}}\n",
      "stream": "stdout",
      "containerID": "5aeef33b3cfdafa517d8e1d8c4fe4e08901d99958bc6ad3ca5c74891120a0c44"
     },
@@ -9489,7 +9489,7 @@
     "IKey": "<IKey>",
     "ItemCount": 1,
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "GET /api/orders",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -9717,7 +9717,7 @@
     "IKey": "<IKey>",
     "ItemCount": 1,
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "SQL: contoso-sql.database.windows.net | ordersdb",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -10411,7 +10411,7 @@
     "IKey": "<IKey>",
     "ItemCount": 1,
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "Order history",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -10605,7 +10605,7 @@
     "IKey": "<IKey>",
     "ItemCount": 1,
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "OrderSubmitted",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -10787,7 +10787,7 @@
     "Location": "eastus",
     "Measurements": {},
     "Message": "Sample message text",
-    "Name": "contoso-",
+    "Name": "contoso-homepage-ping",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -12109,11 +12109,11 @@
      "packageName": "LoadSales.dtsx",
      "eventName": "OnPreValidate",
      "messageSourceName": "Data Flow Task",
-     "messageSourceId": "{1a45a5a4-3df9-4f02-b818-ebf583829ad2}",
+     "messageSourceId": "{f0000000-0000-4000-8000-9865c7a97beb}",
      "subcomponentName": "SSIS.Pipeline",
      "packagePath": "\\Package\\Data Flow Task",
      "executionPath": "\\LoadSales\\Data Flow Task",
-     "threadId": "{1a45a5a4-3df9-4f02-b818-ebf583829ad2}"
+     "threadId": "{f0000000-0000-4000-8000-9865c7a97beb}"
     },
     "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/CONTOSO-RG/PROVIDERS/MICROSOFT.DATAFACTORY/FACTORIES/CONTOSO-ADF"
    },
@@ -12799,7 +12799,7 @@
     "category": "accounts",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "accounts",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -12880,7 +12880,7 @@
     "category": "clusters",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "clusters",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -12961,7 +12961,7 @@
     "category": "notebook",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "notebook",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -13042,7 +13042,7 @@
     "category": "jobs",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "jobs",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -13123,7 +13123,7 @@
     "category": "databrickssql",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "databrickssql",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -14192,7 +14192,7 @@
      "ContainerGroupName": "contoso-app--i7rw667-6bb8674cf-cs5tn",
      "Stream": "stdout",
      "ContainerImage": "contoso.azurecr.io/web:1.0",
-     "ContainerGroupId": "07b605bb-eb43-4c32-a393-528b613fcc10",
+     "ContainerGroupId": "f0000000-0000-4000-8000-aeaceac2f255",
      "EnvironmentName": "contoso-env",
      "Log": "GET /health 200",
      "ContainerAppName": "contoso-app",
@@ -16648,7 +16648,7 @@
     "Operation": "FileDownloaded",
     "OrganizationId": "11111111-1111-1111-1111-111111111111",
     "RecordType": 6,
-    "UserKey": "i:0h.f|membership|10032000a1b2c3d4@live.com",
+    "UserKey": "i:0h.f|membership|10032000a1b2c3d4@contoso.com",
     "UserType": 0,
     "Version": 1,
     "Workload": "SharePoint",
@@ -16898,7 +16898,7 @@
     "Operation": "SharingInvitationCreated",
     "OrganizationId": "11111111-1111-1111-1111-111111111111",
     "RecordType": 14,
-    "UserKey": "i:0h.f|membership|10032000a1b2c3d4@live.com",
+    "UserKey": "i:0h.f|membership|10032000a1b2c3d4@contoso.com",
     "UserType": 0,
     "Version": 1,
     "Workload": "SharePoint",
@@ -17121,7 +17121,7 @@
     "Operation": "ListItemUpdated",
     "OrganizationId": "11111111-1111-1111-1111-111111111111",
     "RecordType": 36,
-    "UserKey": "i:0h.f|membership|10032000a1b2c3d4@live.com",
+    "UserKey": "i:0h.f|membership|10032000a1b2c3d4@contoso.com",
     "UserType": 0,
     "Version": 1,
     "Workload": "SharePoint",
@@ -20273,10 +20273,10 @@
     "SystemAlertId": "2342409243234234_F2BFED55-5997-4FEA-95BD-BB7C6DDCD061",
     "AzureResourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-contoso/providers/Microsoft.Compute/virtualMachines/vm-contoso-01",
     "AzureResourceSubscriptionId": "00000000-0000-0000-0000-000000000000",
-    "WorkspaceId": "077BA6B7-8759-4F41-9F97-017EB7D3E0A8",
+    "WorkspaceId": "f0000000-0000-4000-8000-878d331b4762",
     "WorkspaceSubscriptionId": "00000000-0000-0000-0000-000000000000",
     "WorkspaceResourceGroup": "omsrg",
-    "AgentId": "5A651129-98E6-4E6C-B2CE-AB89BD815616",
+    "AgentId": "f0000000-0000-4000-8000-73288cfec3d3",
     "CompromisedEntity": "vm-contoso-01",
     "Intent": "Execution",
     "AlertDisplayName": "Suspicious process detected",
@@ -20475,7 +20475,7 @@
      },
      "additionalData": {
       "usersWithNoMfaObjectIdList": [
-       "4da84f70-3bf5-4537-ab16-01100fd5c378"
+       "f0000000-0000-4000-8000-ffd9e3b9c056"
       ]
      },
      "metadata": {
@@ -20944,7 +20944,7 @@
      },
      "additionalData": {
       "usersWithNoMfaObjectIdList": [
-       "4da84f70-3bf5-4537-ab16-01100fd5c378"
+       "f0000000-0000-4000-8000-ffd9e3b9c056"
       ]
      },
      "metadata": {
@@ -25305,19 +25305,19 @@
     "eventType": "AuditEvent",
     "eventTime": "2026-12-01T10:15:30.1460838Z",
     "data": {
-     "id": "2518505060978539161;00000064-0000-8888-8000-000000000000;86fbe369-3f5d-4f52-9ab0-3be7db271948",
-     "correlationId": "86fbe369-3f5d-4f52-9ab0-3be7db271948",
-     "activityId": "033fde68-f713-4984-b24f-8d7a73d1ade6",
-     "actorCUID": "a718550e-4777-4058-8298-bff88d0cb524",
-     "actorUserId": "d6a98b6c-6932-485c-a986-aea9fc981df0",
+     "id": "2518505060978539161;00000064-0000-8888-8000-000000000000;f0000000-0000-4000-8000-09db7ce30b65",
+     "correlationId": "f0000000-0000-4000-8000-09db7ce30b65",
+     "activityId": "f0000000-0000-4000-8000-afb978fe52da",
+     "actorCUID": "f0000000-0000-4000-8000-1c56b21622c8",
+     "actorUserId": "f0000000-0000-4000-8000-8323d992235c",
      "actorClientId": "00000000-0000-0000-0000-000000000000",
      "actorUPN": "jdoe@contoso.com",
      "authenticationMechanism": "AAD_Cookie",
      "timestamp": "2026-12-01T10:15:30.1460838+00:00",
      "scopeType": "organization",
      "scopeDisplayName": "contoso (Organization)",
-     "scopeId": "73638cd5-0dda-4128-9fd6-48c16d4e4de3",
-     "projectId": "2e0ffea5-d693-4711-862c-94393bacadcb",
+     "scopeId": "f0000000-0000-4000-8000-d0355b12e199",
+     "projectId": "f0000000-0000-4000-8000-f33e726aaa63",
      "projectName": "Payments",
      "ipAddress": "203.0.113.10",
      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/131.0",
@@ -25479,19 +25479,19 @@
     "eventType": "AuditEvent",
     "eventTime": "2026-12-01T10:15:30.1460838Z",
     "data": {
-     "id": "2518505060978539161;00000064-0000-8888-8000-000000000000;86fbe369-3f5d-4f52-9ab0-3be7db271948",
-     "correlationId": "86fbe369-3f5d-4f52-9ab0-3be7db271948",
-     "activityId": "033fde68-f713-4984-b24f-8d7a73d1ade6",
-     "actorCUID": "a718550e-4777-4058-8298-bff88d0cb524",
-     "actorUserId": "d6a98b6c-6932-485c-a986-aea9fc981df0",
+     "id": "2518505060978539161;00000064-0000-8888-8000-000000000000;f0000000-0000-4000-8000-09db7ce30b65",
+     "correlationId": "f0000000-0000-4000-8000-09db7ce30b65",
+     "activityId": "f0000000-0000-4000-8000-afb978fe52da",
+     "actorCUID": "f0000000-0000-4000-8000-1c56b21622c8",
+     "actorUserId": "f0000000-0000-4000-8000-8323d992235c",
      "actorClientId": "00000000-0000-0000-0000-000000000000",
      "actorUPN": "jdoe@contoso.com",
      "authenticationMechanism": "AAD_Cookie",
      "timestamp": "2026-12-01T10:15:30.1460838+00:00",
      "scopeType": "organization",
      "scopeDisplayName": "contoso (Organization)",
-     "scopeId": "73638cd5-0dda-4128-9fd6-48c16d4e4de3",
-     "projectId": "2e0ffea5-d693-4711-862c-94393bacadcb",
+     "scopeId": "f0000000-0000-4000-8000-d0355b12e199",
+     "projectId": "f0000000-0000-4000-8000-f33e726aaa63",
      "projectName": "Payments",
      "ipAddress": "203.0.113.10",
      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/131.0",
@@ -26374,7 +26374,7 @@
     "correlationId": "22222222-2222-2222-2222-222222222222",
     "properties": {
      "ActivityType": "<ActivityType>",
-     "Name": "contoso-",
+     "Name": "contoso-checkpoint",
      "Parameters": {},
      "Source": "<Source>",
      "UserName": "contoso-user"
@@ -26874,7 +26874,7 @@
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-desktopvirtualization-workspaces-logs",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/wvdmanagement",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/resource-logs-schema",
-    "file:///home/user/catscan/azure-virtual-desktop-eventhub-field-schemas.json"
+    "https://github.com/adamliq/catscan/blob/main/azure-virtual-desktop-eventhub-field-schemas.json"
    ],
    "notes": "No wire sample published for AVD diagnostics; prior local research file also marks Event Hub paths unverified. Properties derived from LA WVDManagement columns; wire casing/nesting unverified."
   },
@@ -26969,7 +26969,7 @@
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-desktopvirtualization-workspaces-logs",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/wvdfeeds",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/resource-logs-schema",
-    "file:///home/user/catscan/azure-virtual-desktop-eventhub-field-schemas.json"
+    "https://github.com/adamliq/catscan/blob/main/azure-virtual-desktop-eventhub-field-schemas.json"
    ],
    "notes": "No wire sample published for AVD diagnostics; prior local research file also marks Event Hub paths unverified. Properties derived from LA WVDFeeds columns; wire casing/nesting unverified."
   },
@@ -27656,7 +27656,7 @@
      "scanTotalRunTimeInSeconds": "0",
      "runType": "Manual",
      "errorDetails": "empty_value",
-     "scanResultId": "0dc51a72-4156-40e3-8539-b5728394561f"
+     "scanResultId": "f0000000-0000-4000-8000-6d7300bd374f"
     },
     "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/CONTOSO-RG/PROVIDERS/MICROSOFT.PURVIEW/ACCOUNTS/CONTOSO-PURVIEW",
     "category": "ScanStatusLogEvent",
@@ -27963,7 +27963,7 @@
     "category": "Windows365AuditLogs",
     "properties": {
      "ActivityId": "b0c1d2e3-0000-4000-8000-000000000f01",
-     "ApplicationId": "0af06dc6-e4b5-4f28-818e-e78e62d137a5",
+     "ApplicationId": "f0000000-0000-4000-8000-118b750a1d82",
      "ApplicationName": "Windows 365",
      "ComponentName": "CloudPcProvisioning",
      "ServiceName": "CloudPC",
@@ -28585,10 +28585,9 @@
     }
    ],
    "sources": [
-    "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema",
-    "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-maps-accounts-logs"
+    "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "No Microsoft sample or wire schema found; record built from the Azure Monitor common resource-log envelope. Microsoft.Maps/accounts is NOT listed in the Azure Monitor supported resource-log categories (only metrics are documented for Azure Maps); this catalogue row may be invalid. Sample is a placeholder."
+   "notes": "No Microsoft sample or wire schema found; record built from the Azure Monitor common resource-log envelope. Microsoft.Maps/accounts is NOT listed in the Azure Monitor supported resource-log categories (only metrics are documented for Azure Maps); this catalogue row may be invalid. Sample is a placeholder. Microsoft publishes no supported-logs page for Microsoft.Maps/accounts (the expected URL returned 404 when checked on 2026-12-07)."
   },
   {
    "resource_type": "Microsoft.AzureStackHCI/clusters",
@@ -28678,7 +28677,7 @@
     "properties": {
      "BufferSize": 1,
      "EventType": "<EventType>",
-     "Name": "contoso-",
+     "Name": "host01.contoso.com",
      "RData": "<RData>",
      "RecordId": "22222222-2222-2222-2222-222222222222",
      "Source": "<Source>",
@@ -28807,7 +28806,7 @@
      "Lookup": "<Lookup>",
      "MasterServer": "<MasterServer>",
      "Mode": "<Mode>",
-     "Name": "contoso-",
+     "Name": "contoso.com",
      "NameServer": "contoso-server",
      "NewFriendlyName": "contoso-newfriendly",
      "NewPropertyValues": "<NewPropertyValues>",
@@ -30244,7 +30243,7 @@
      "Error": "0",
      "ConnectionID": "12",
      "DatabaseName": "AdventureWorks",
-     "SessionID": "3D063F66-A111-48EE-B960-141DEBDA8951",
+     "SessionID": "f0000000-0000-4000-8000-ff04e2b5c839",
      "SPID": "180",
      "ClientProcessID": "4480",
      "ApplicationName": "PowerBI",
@@ -30851,8 +30850,8 @@
      "SessionIdentifier": "session-001",
      "Stream": "stdout",
      "ContainerImage": "mcr.microsoft.com/dotnet/samples:aspnetapp",
-     "ContainerGroupName": "4fa280c8-db9d-4244-958a-6a26dcfe078b",
-     "ContainerGroupId": "4fa280c8-db9d-4244-958a-6a26dcfe078b",
+     "ContainerGroupName": "f0000000-0000-4000-8000-828c82f44aec",
+     "ContainerGroupId": "f0000000-0000-4000-8000-828c82f44aec",
      "ContainerName": "sessionlog"
     },
     "category": "AppEnvSessionConsoleLogs",
@@ -30932,7 +30931,7 @@
      "Log": "Start to allocate pod",
      "NodeName": "aks-node-000001",
      "SessionPoolName": "contoso-session-pool",
-     "PodName": "611ce39a-b5a7-4174-9ac2-2a966eb006f5",
+     "PodName": "f0000000-0000-4000-8000-cae22388c484",
      "Level": "Info"
     },
     "category": "AppEnvSessionLifeCycleLogs",
@@ -30987,7 +30986,7 @@
      "Log": "Start to delete pod because of HostShutdown.",
      "NodeName": "aks-node-000001",
      "SessionPoolName": "contoso-session-pool",
-     "PodName": "611ce39a-b5a7-4174-9ac2-2a966eb006f5",
+     "PodName": "f0000000-0000-4000-8000-cae22388c484",
      "Level": "Info"
     },
     "category": "AppEnvSessionPoolEventLogs",
@@ -31043,7 +31042,7 @@
      "RevisionName": "contoso-spring-app--rev1",
      "ContainerName": "app",
      "ContainerGroupName": "contoso-spring-app--rev1-6bb8674cf-cs5tn",
-     "ContainerGroupId": "07b605bb-eb43-4c32-a393-528b613fcc10",
+     "ContainerGroupId": "f0000000-0000-4000-8000-aeaceac2f255",
      "ContainerId": "eb498dafacc8f6acd55cbc9516af64045cd99b39e87749d44f56c4dfc7f1d83b",
      "ContainerImage": "contoso.azurecr.io/spring-app:1.0",
      "EnvironmentName": "contoso-env",
@@ -33110,7 +33109,7 @@
   },
   {
    "resource_type": "Microsoft.ClassicNetwork/networksecuritygroups",
-   "category": "`Network Security Group Rule Flow Event`",
+   "category": "Network Security Group Rule Flow Event",
    "export_mechanism": "Diagnostic settings (resource log)",
    "evidence": "inferred",
    "storage_path": "insights-logs-networksecuritygroupruleflowevent/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.CLASSICNETWORK/NETWORKSECURITYGROUPS/{name}/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json  (container name unverified)",
@@ -33785,7 +33784,7 @@
     "time": "2026-01-15T10:15:30.1234567Z",
     "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/CONTOSO-RG/PROVIDERS/MICROSOFT.CONNECTEDCACHE/ISPCUSTOMERS/CONTOSO-ISP",
     "category": "Events",
-    "cacheNodeId": "d5835871-a557-44d2-81b9-62ff0e20abec",
+    "cacheNodeId": "f0000000-0000-4000-8000-4036f9912108",
     "hitRatioMbps": 0.99,
     "hitMbps": 2.33,
     "missMbps": 1.12,
@@ -35011,7 +35010,7 @@
     "category": "Apps",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "apps",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35095,7 +35094,7 @@
     "category": "BrickStoreHttpGateway",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "brickStoreHttpGateway",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35179,7 +35178,7 @@
     "category": "BudgetPolicyCentral",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "budgetPolicyCentral",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35263,7 +35262,7 @@
     "category": "capsule8Dataplane",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "capsule8Dataplane",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35344,7 +35343,7 @@
     "category": "clamAVScan",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "clamAVScan",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35425,7 +35424,7 @@
     "category": "CloudStorageMetadata",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "cloudStorageMetadata",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35509,7 +35508,7 @@
     "category": "clusterLibraries",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "clusterLibraries",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35590,7 +35589,7 @@
     "category": "ClusterPolicies",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "clusterPolicies",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35674,7 +35673,7 @@
     "category": "Dashboards",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "dashboards",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35758,7 +35757,7 @@
     "category": "DataMonitoring",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "dataMonitoring",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35842,7 +35841,7 @@
     "category": "DataRooms",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "dataRooms",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -35926,7 +35925,7 @@
     "category": "dbfs",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "dbfs",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36007,7 +36006,7 @@
     "category": "deltaPipelines",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "deltaPipelines",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36088,7 +36087,7 @@
     "category": "featureStore",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "featureStore",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36169,7 +36168,7 @@
     "category": "Files",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "files",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36253,7 +36252,7 @@
     "category": "Filesystem",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "filesystem",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36337,7 +36336,7 @@
     "category": "genie",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "genie",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36418,7 +36417,7 @@
     "category": "gitCredentials",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "gitCredentials",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36499,7 +36498,7 @@
     "category": "globalInitScripts",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "globalInitScripts",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36580,7 +36579,7 @@
     "category": "Groups",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "groups",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36664,7 +36663,7 @@
     "category": "iamRole",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "iamRole",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36745,7 +36744,7 @@
     "category": "Ingestion",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "ingestion",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36829,7 +36828,7 @@
     "category": "instancePools",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "instancePools",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36910,7 +36909,7 @@
     "category": "LakeviewConfig",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "lakeviewConfig",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -36994,7 +36993,7 @@
     "category": "LineageTracking",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "lineageTracking",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37078,7 +37077,7 @@
     "category": "MarketplaceConsumer",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "marketplaceConsumer",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37162,7 +37161,7 @@
     "category": "MarketplaceProvider",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "marketplaceProvider",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37246,7 +37245,7 @@
     "category": "mlflowAcledArtifact",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "mlflowAcledArtifact",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37327,7 +37326,7 @@
     "category": "mlflowExperiment",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "mlflowExperiment",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37408,7 +37407,7 @@
     "category": "modelRegistry",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "modelRegistry",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37489,7 +37488,7 @@
     "category": "OnlineTables",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "onlineTables",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37573,7 +37572,7 @@
     "category": "partnerHub",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "partnerHub",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37654,7 +37653,7 @@
     "category": "PredictiveOptimization",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "predictiveOptimization",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37738,7 +37737,7 @@
     "category": "RBAC",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "rBAC",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37822,7 +37821,7 @@
     "category": "RemoteHistoryService",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "remoteHistoryService",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37903,7 +37902,7 @@
     "category": "repos",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "repos",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -37984,7 +37983,7 @@
     "category": "RFA",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "rFA",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38068,7 +38067,7 @@
     "category": "secrets",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "secrets",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38149,7 +38148,7 @@
     "category": "serverlessRealTimeInference",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "serverlessRealTimeInference",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38230,7 +38229,7 @@
     "category": "sqlanalytics",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "sqlanalytics",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38310,7 +38309,7 @@
     "category": "sqlPermissions",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "sqlPermissions",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38391,7 +38390,7 @@
     "category": "ssh",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "ssh",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38472,7 +38471,7 @@
     "category": "unityCatalog",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "unityCatalog",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38553,7 +38552,7 @@
     "category": "VectorSearch",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "vectorSearch",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38637,7 +38636,7 @@
     "category": "WebhookNotifications",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "webhookNotifications",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38721,7 +38720,7 @@
     "category": "webTerminal",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "webTerminal",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38802,7 +38801,7 @@
     "category": "workspace",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "workspace",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -38883,7 +38882,7 @@
     "category": "WorkspaceFiles",
     "properties": {
      "sourceIPAddress": "203.0.113.10",
-     "logId": "c3cafe2a-0fb9-3bd2-a129-449a114fcac3",
+     "logId": "f0000000-0000-4000-8000-3641e41336d3",
      "serviceName": "workspaceFiles",
      "userAgent": "Mozilla/5.0",
      "response": "{\"statusCode\":200,\"result\":null}",
@@ -39466,7 +39465,7 @@
      "packagePath": "\\Package",
      "contextType": "60",
      "contextSourceName": "LoadSales",
-     "contextSourceId": "{E2CF27FB-EA48-41E9-AF6F-3FE938B4ADE1}",
+     "contextSourceId": "{f0000000-0000-4000-8000-2fd6a32ec5b6}",
      "propertyName": "DelayValidation",
      "propertyValue": "False"
     },
@@ -43638,7 +43637,7 @@
   },
   {
    "resource_type": "Microsoft.DBforPostgreSQL/servers",
-   "category": "`PostgreSQLLogs`",
+   "category": "PostgreSQLLogs",
    "export_mechanism": "Diagnostic settings (resource log)",
    "evidence": "inferred",
    "storage_path": "insights-logs-postgresqllogs/resourceId=/SUBSCRIPTIONS/{subscriptionId}/RESOURCEGROUPS/{resourceGroup}/PROVIDERS/MICROSOFT.DBFORPOSTGRESQL/SERVERS/{SERVERSNAME}/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
@@ -43735,7 +43734,7 @@
   },
   {
    "resource_type": "Microsoft.DBforPostgreSQL/servers",
-   "category": "`QueryStoreRuntimeStatistics`",
+   "category": "QueryStoreRuntimeStatistics",
    "export_mechanism": "Diagnostic settings (resource log)",
    "evidence": "inferred",
    "storage_path": "insights-logs-querystoreruntimestatistics/resourceId=/SUBSCRIPTIONS/{subscriptionId}/RESOURCEGROUPS/{resourceGroup}/PROVIDERS/MICROSOFT.DBFORPOSTGRESQL/SERVERS/{SERVERSNAME}/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
@@ -43874,7 +43873,7 @@
   },
   {
    "resource_type": "Microsoft.DBforPostgreSQL/servers",
-   "category": "`QueryStoreWaitStatistics`",
+   "category": "QueryStoreWaitStatistics",
    "export_mechanism": "Diagnostic settings (resource log)",
    "evidence": "inferred",
    "storage_path": "insights-logs-querystorewaitstatistics/resourceId=/SUBSCRIPTIONS/{subscriptionId}/RESOURCEGROUPS/{resourceGroup}/PROVIDERS/MICROSOFT.DBFORPOSTGRESQL/SERVERS/{SERVERSNAME}/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
@@ -43965,7 +43964,7 @@
   },
   {
    "resource_type": "Microsoft.DBforPostgreSQL/serversv2",
-   "category": "`PostgreSQLLogs`",
+   "category": "PostgreSQLLogs",
    "export_mechanism": "Diagnostic settings (resource log)",
    "evidence": "inferred",
    "storage_path": "insights-logs-postgresqllogs/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.DBFORPOSTGRESQL/SERVERGROUPSV2/CONTOSO-CITUS/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
@@ -44925,7 +44924,7 @@
     "level": "Informational",
     "properties": {
      "ActivityType": "<ActivityType>",
-     "Name": "contoso-",
+     "Name": "contoso-checkpoint",
      "Parameters": {},
      "Source": "<Source>",
      "UserName": "contoso-user"
@@ -44963,7 +44962,7 @@
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-desktopvirtualization-workspaces-logs",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/wvdcheckpoints",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/resource-logs-schema",
-    "file:///home/user/catscan/azure-virtual-desktop-eventhub-field-schemas.json"
+    "https://github.com/adamliq/catscan/blob/main/azure-virtual-desktop-eventhub-field-schemas.json"
    ],
    "notes": "No wire sample published for AVD diagnostics; prior local research file also marks Event Hub paths unverified. Properties derived from LA WVDCheckpoints columns (Checkpoint on workspaces has no LA table listed for workspaces; WVDCheckpoints used as proxy); wire casing/nesting unverified."
   },
@@ -45040,7 +45039,7 @@
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-desktopvirtualization-workspaces-logs",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/wvderrors",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/resource-logs-schema",
-    "file:///home/user/catscan/azure-virtual-desktop-eventhub-field-schemas.json"
+    "https://github.com/adamliq/catscan/blob/main/azure-virtual-desktop-eventhub-field-schemas.json"
    ],
    "notes": "No wire sample published for AVD diagnostics; prior local research file also marks Event Hub paths unverified. Properties derived from LA WVDErrors columns; wire casing/nesting unverified."
   },
@@ -49274,7 +49273,7 @@
    "storage_path": "insights-logs-autoscalelogs/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.EVENTHUB/NAMESPACES/{name}/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {...}, {...} ]}",
    "sample_record": {
-    "TrackingId": "fb1b3676-bb2d-4b17-85b7-be1c7aa1967e",
+    "TrackingId": "f0000000-0000-4000-8000-0c23a78d847c",
     "Message": "Scaled-up EventHub TUs (UpdateStartTimeUTC: 1/15/2026 10:00:00 AM, PreviousValue: 1, UpdatedThroughputUnitValue: 2, AutoScaleReason: 'IncomingMessagesPerSecond reached 2170')",
     "ResourceId": "/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/contoso-rg/providers/microsoft.eventhub/namespaces/contoso-ehns"
    },
@@ -51406,7 +51405,7 @@
     "Location": "eastus",
     "Measurements": {},
     "Message": "Sample message text",
-    "Name": "contoso-",
+    "Name": "contoso-homepage-ping",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -51610,7 +51609,7 @@
     "IKey": "<IKey>",
     "ItemCount": 1,
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "Order history",
     "NetworkDurationMs": 12.5,
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
@@ -51828,7 +51827,7 @@
     "IKey": "<IKey>",
     "ItemCount": 1,
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "SQL: contoso-sql.database.windows.net | ordersdb",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -52056,7 +52055,7 @@
     "IKey": "<IKey>",
     "ItemCount": 1,
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "OrderSubmitted",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -52503,7 +52502,7 @@
     "ItemCount": 1,
     "Max": 12.5,
     "Min": 12.5,
-    "Name": "contoso-",
+    "Name": "OrdersQueueLength",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -52694,7 +52693,7 @@
     "IKey": "<IKey>",
     "ItemCount": 1,
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "Order history",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -52877,7 +52876,7 @@
     "AppRoleInstance": "<AppRoleInstance>",
     "AppRoleName": "contoso-approle",
     "AppVersion": "<AppVersion>",
-    "Category": "<Category>",
+    "Category": "Processor",
     "ClientBrowser": "<ClientBrowser>",
     "ClientCity": "<ClientCity>",
     "ClientCountryOrRegion": "<ClientCountryOrRegion>",
@@ -52886,10 +52885,10 @@
     "ClientOS": "<ClientOS>",
     "ClientStateOrProvince": "<ClientStateOrProvince>",
     "ClientType": "<ClientType>",
-    "Counter": "<Counter>",
+    "Counter": "% Processor Time",
     "IKey": "<IKey>",
-    "Instance": "<Instance>",
-    "Name": "contoso-",
+    "Instance": "_Total",
+    "Name": "% Processor Time",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -53080,7 +53079,7 @@
     "IKey": "<IKey>",
     "ItemCount": 1,
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "GET /api/orders",
     "OperationId": "22222222-2222-2222-2222-222222222222",
     "OperationName": "contoso-operation",
     "ParentId": "22222222-2222-2222-2222-222222222222",
@@ -53292,7 +53291,7 @@
     "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/CONTOSO-RG/PROVIDERS/MICROSOFT.INSIGHTS/COMPONENTS/CONTOSO-AI",
     "EventType": "<EventType>",
     "Measurements": {},
-    "Name": "contoso-",
+    "Name": "SamplingRateChanged",
     "Properties": {},
     "Type": "AppSystemEvents"
    },
@@ -53970,7 +53969,7 @@
     "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-kubernetes-connectedclusters-logs",
     "https://learn.microsoft.com/azure/aks/aksarc/get-on-demand-logs"
    ],
-   "notes": "Control-plane logs of AKS enabled by Azure Arc (Azure Local) via connectedClusters diagnostic settings. No Microsoft doc sample; Wire shape cross-checked against a real unofficial SampleInputRecords file found in an unofficial public GitHub copy (AzureArcKubernetes/SampleInputRecords and TransformManifest/*/SampleInputRecords); that is not Microsoft documentation, so it does not raise the evidence level by itself. Values here are fictionalised. Same shape as AKS resource logs: operationName 'Microsoft.Kubernetes/connectedClusters/diagnosticLogs/Read', properties.{log, stream, pod[, containerID]}. properties.log is a raw container log line (for kube-audit/kube-audit-admin: a JSON-encoded audit.k8s.io/v1 Event string with trailing newline). No level/resultType/correlationId. Log line text here is illustrative. Part of this shape was cross-checked against an unofficial third-party copy of Azure Monitor sample input records (not Microsoft documentation)."
+   "notes": "Control-plane logs of AKS enabled by Azure Arc (Azure Local) via connectedClusters diagnostic settings. No Microsoft doc sample; Wire shape cross-checked against a real unofficial SampleInputRecords file found in an unofficial public GitHub copy (AzureArcKubernetes/SampleInputRecords and TransformManifest/*/SampleInputRecords); that is not Microsoft documentation, so it does not raise the evidence level by itself. Values here are fictionalised. Same shape as AKS resource logs: operationName 'Microsoft.Kubernetes/connectedClusters/diagnosticLogs/Read', properties.{log, stream, pod[, containerID]}. properties.log is a raw container log line (for kube-audit/kube-audit-admin: a JSON-encoded audit.k8s.io/v1 Event string with trailing newline). No level/resultType/correlationId. Log line text here is illustrative. Part of this shape was cross-checked against an unofficial third-party copy of Azure Monitor sample input records (not Microsoft documentation). Log Analytics table: ArcK8sControlPlane (column names there are a hint only, not the wire shape)."
   },
   {
    "resource_type": "Microsoft.Kubernetes/connectedClusters",
@@ -54016,7 +54015,7 @@
     "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-kubernetes-connectedclusters-logs",
     "https://learn.microsoft.com/azure/aks/aksarc/get-on-demand-logs"
    ],
-   "notes": "Control-plane logs of AKS enabled by Azure Arc (Azure Local) via connectedClusters diagnostic settings. No Microsoft doc sample; Wire shape cross-checked against a real unofficial SampleInputRecords file found in an unofficial public GitHub copy (AzureArcKubernetes/SampleInputRecords and TransformManifest/*/SampleInputRecords); that is not Microsoft documentation, so it does not raise the evidence level by itself. Values here are fictionalised. Same shape as AKS resource logs: operationName 'Microsoft.Kubernetes/connectedClusters/diagnosticLogs/Read', properties.{log, stream, pod[, containerID]}. properties.log is a raw container log line (for kube-audit/kube-audit-admin: a JSON-encoded audit.k8s.io/v1 Event string with trailing newline). No level/resultType/correlationId. Part of this shape was cross-checked against an unofficial third-party copy of Azure Monitor sample input records (not Microsoft documentation)."
+   "notes": "Control-plane logs of AKS enabled by Azure Arc (Azure Local) via connectedClusters diagnostic settings. No Microsoft doc sample; Wire shape cross-checked against a real unofficial SampleInputRecords file found in an unofficial public GitHub copy (AzureArcKubernetes/SampleInputRecords and TransformManifest/*/SampleInputRecords); that is not Microsoft documentation, so it does not raise the evidence level by itself. Values here are fictionalised. Same shape as AKS resource logs: operationName 'Microsoft.Kubernetes/connectedClusters/diagnosticLogs/Read', properties.{log, stream, pod[, containerID]}. properties.log is a raw container log line (for kube-audit/kube-audit-admin: a JSON-encoded audit.k8s.io/v1 Event string with trailing newline). No level/resultType/correlationId. Part of this shape was cross-checked against an unofficial third-party copy of Azure Monitor sample input records (not Microsoft documentation). Log Analytics table: ArcK8sAudit (column names there are a hint only, not the wire shape)."
   },
   {
    "resource_type": "Microsoft.Kubernetes/connectedClusters",
@@ -54062,7 +54061,7 @@
     "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-kubernetes-connectedclusters-logs",
     "https://learn.microsoft.com/azure/aks/aksarc/get-on-demand-logs"
    ],
-   "notes": "Control-plane logs of AKS enabled by Azure Arc (Azure Local) via connectedClusters diagnostic settings. No Microsoft doc sample; Wire shape cross-checked against a real unofficial SampleInputRecords file found in an unofficial public GitHub copy (AzureArcKubernetes/SampleInputRecords and TransformManifest/*/SampleInputRecords); that is not Microsoft documentation, so it does not raise the evidence level by itself. Values here are fictionalised. Same shape as AKS resource logs: operationName 'Microsoft.Kubernetes/connectedClusters/diagnosticLogs/Read', properties.{log, stream, pod[, containerID]}. properties.log is a raw container log line (for kube-audit/kube-audit-admin: a JSON-encoded audit.k8s.io/v1 Event string with trailing newline). No level/resultType/correlationId. kube-audit-admin excludes get/list verbs. Part of this shape was cross-checked against an unofficial third-party copy of Azure Monitor sample input records (not Microsoft documentation)."
+   "notes": "Control-plane logs of AKS enabled by Azure Arc (Azure Local) via connectedClusters diagnostic settings. No Microsoft doc sample; Wire shape cross-checked against a real unofficial SampleInputRecords file found in an unofficial public GitHub copy (AzureArcKubernetes/SampleInputRecords and TransformManifest/*/SampleInputRecords); that is not Microsoft documentation, so it does not raise the evidence level by itself. Values here are fictionalised. Same shape as AKS resource logs: operationName 'Microsoft.Kubernetes/connectedClusters/diagnosticLogs/Read', properties.{log, stream, pod[, containerID]}. properties.log is a raw container log line (for kube-audit/kube-audit-admin: a JSON-encoded audit.k8s.io/v1 Event string with trailing newline). No level/resultType/correlationId. kube-audit-admin excludes get/list verbs. Part of this shape was cross-checked against an unofficial third-party copy of Azure Monitor sample input records (not Microsoft documentation). Log Analytics table: ArcK8sAuditAdmin (column names there are a hint only, not the wire shape)."
   },
   {
    "resource_type": "Microsoft.Kubernetes/connectedClusters",
@@ -54986,9 +54985,9 @@
     "operationName": "Microsoft.Logic/integrationAccounts/trackingEvents",
     "operationVersion": "2015-08-01-preview",
     "category": "IntegrationAccountTrackingEvents",
-    "correlationId": "ba169c3b-e907-4cb8-a785-5008629d18bb",
+    "correlationId": "f0000000-0000-4000-8000-063636428d3e",
     "properties": {
-     "trackingId": "1e306413-33dd-4431-8273-3f2394d3b783",
+     "trackingId": "f0000000-0000-4000-8000-e86ead88a22a",
      "sourceType": "Microsoft.Logic/workflows",
      "source": {
       "workflow": {
@@ -55000,15 +54999,15 @@
       },
       "runInstance": {
        "runId": "08584990862326307445020194186CU16",
-       "trackingId": "5270ab99-3268-492e-99cf-0552b5cc92c3",
+       "trackingId": "f0000000-0000-4000-8000-61685a0fc082",
        "clientTrackingId": "08584990862326307445020194186CU16"
       },
       "operation": {
        "operationName": "Decode_X12_message",
        "repeatItemScopeName": "",
-       "trackingId": "ba169c3b-e907-4cb8-a785-5008629d18bb",
-       "correlationId": "9c72fd3a-f319-4755-9083-a347efc2d122",
-       "clientRequestId": "ba169c3b-e907-4cb8-a785-5008629d18bb"
+       "trackingId": "f0000000-0000-4000-8000-063636428d3e",
+       "correlationId": "f0000000-0000-4000-8000-9822223fbd6f",
+       "clientRequestId": "f0000000-0000-4000-8000-063636428d3e"
       }
      },
      "event": {
@@ -59710,7 +59709,7 @@
    "event_hub_wrapper": "",
    "sample_record": {
     "time": "2026-01-15T10:15:30.1234567Z",
-    "systemId": "55ff55ff-aa66-bb77-cc88-99dd99dd99dd",
+    "systemId": "f0000000-0000-4000-8000-4808195531cb",
     "macAddress": "000D3AF87856",
     "category": "NetworkSecurityGroupFlowEvent",
     "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/CONTOSO-RG/PROVIDERS/MICROSOFT.NETWORK/NETWORKSECURITYGROUPS/CONTOSO-NSG",
@@ -65160,7 +65159,7 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema",
     "https://learn.microsoft.com/azure/azure-monitor/reference/tables/ncsstoragealerts",
-    "https://learn.microsoft.com/azure/operator-nexus/concepts-storage-appliance-monitoring"
+    "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-networkcloud-storageappliances-logs"
    ],
    "notes": "Built from the common resource-log envelope plus the NCSStorageAlerts Log Analytics columns. LA columns that map to envelope fields (OperationName, ResultType, Location, CorrelationId, ...) are shown top-level; the remaining columns are assumed to sit under properties with camelCase names; exact wire casing/nesting not verified. Operator Nexus storage appliance (Pure Storage) logs; Audit and Logs categories share the NCSStorageLogs table."
   },
@@ -65239,7 +65238,7 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema",
     "https://learn.microsoft.com/azure/azure-monitor/reference/tables/ncsstoragelogs",
-    "https://learn.microsoft.com/azure/operator-nexus/concepts-storage-appliance-monitoring"
+    "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-networkcloud-storageappliances-logs"
    ],
    "notes": "Built from the common resource-log envelope plus the NCSStorageLogs Log Analytics columns. LA columns that map to envelope fields (OperationName, ResultType, Location, CorrelationId, ...) are shown top-level; the remaining columns are assumed to sit under properties with camelCase names; exact wire casing/nesting not verified. Operator Nexus storage appliance (Pure Storage) logs; Audit and Logs categories share the NCSStorageLogs table."
   },
@@ -65318,7 +65317,7 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema",
     "https://learn.microsoft.com/azure/azure-monitor/reference/tables/ncsstoragelogs",
-    "https://learn.microsoft.com/azure/operator-nexus/concepts-storage-appliance-monitoring"
+    "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-networkcloud-storageappliances-logs"
    ],
    "notes": "Built from the common resource-log envelope plus the NCSStorageLogs Log Analytics columns. LA columns that map to envelope fields (OperationName, ResultType, Location, CorrelationId, ...) are shown top-level; the remaining columns are assumed to sit under properties with camelCase names; exact wire casing/nesting not verified. Operator Nexus storage appliance (Pure Storage) logs; Audit and Logs categories share the NCSStorageLogs table."
   },
@@ -67942,7 +67941,7 @@
      "ArtifactId": "77777777-7777-7777-7777-777777777777",
      "ArtifactKind": "Dataset",
      "ArtifactName": "Sales",
-     "CorrelationId": "E8CFDCD0-F0C2-40E4-8DAA-7FF31D3E638C",
+     "CorrelationId": "f0000000-0000-4000-8000-93fe5e6c56b0",
      "DatasetMode": "Import",
      "EventText": "EVALUATE TOPN(10,'Sales')",
      "Identity": "{\"claims\":{\"upn\":\"user@contoso.com\"}}",
@@ -67952,7 +67951,7 @@
      "ExecutingUser": "user@contoso.com",
      "WorkspaceId": "66666666-6666-6666-6666-666666666666",
      "WorkspaceName": "Contoso Sales",
-     "XmlaRequestId": "58290820-ebbc-4815-9f32-89bbdacbd73f",
+     "XmlaRequestId": "f0000000-0000-4000-8000-597fb090b1a9",
      "XmlaSessionId": "407",
      "Status": "Succeeded",
      "StatusCode": "0",
@@ -68165,7 +68164,7 @@
     "properties": {
      "EventClass": "XM_SEQUERY_END",
      "EventSubclass": "0",
-     "RootActivityId": "ff217fd2-611d-43c0-9c12-19e202a94f70",
+     "RootActivityId": "f0000000-0000-4000-8000-5a8ec774451f",
      "CurrentTime": "2026-01-15T10:15:29.9137358Z",
      "StartTime": "2026-01-15T10:15:29.9137358Z",
      "JobID": "0",
@@ -68180,8 +68179,8 @@
      "Success": "1",
      "Error": "0",
      "ConnectionID": "3",
-     "DatasetID": "5eaa550e-06ac-4adf-aba9-dbf0e8fd1527",
-     "SessionID": "3D063F66-A111-48EE-B960-141DEBDA8951",
+     "DatasetID": "f0000000-0000-4000-8000-650bbd3ba436",
+     "SessionID": "f0000000-0000-4000-8000-ff04e2b5c839",
      "SPID": "180",
      "ClientProcessID": null,
      "ApplicationName": null,
@@ -68828,7 +68827,7 @@
      "scanTotalRunTimeInSeconds": "0",
      "runType": "Manual",
      "errorDetails": "empty_value",
-     "scanResultId": "0dc51a72-4156-40e3-8539-b5728394561f"
+     "scanResultId": "f0000000-0000-4000-8000-6d7300bd374f"
     },
     "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/CONTOSO-RG/PROVIDERS/MICROSOFT.PURVIEW/ACCOUNTS/CONTOSO-PURVIEW",
     "category": "ScanStatusLogEvent",
@@ -75841,8 +75840,8 @@
        ],
        "reason": "Policy",
        "result": "Granted",
-       "roleAssignmentId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
-       "roleDefinitionId": "11bb11bb-cc22-dd33-ee44-55ff55ff55ff",
+       "roleAssignmentId": "f0000000-0000-4000-8000-afff370b91d4",
+       "roleDefinitionId": "f0000000-0000-4000-8000-d8abcf2160c7",
        "type": "RBAC"
       }
      ],
@@ -76036,8 +76035,8 @@
        ],
        "reason": "Policy",
        "result": "Granted",
-       "roleAssignmentId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
-       "roleDefinitionId": "11bb11bb-cc22-dd33-ee44-55ff55ff55ff",
+       "roleAssignmentId": "f0000000-0000-4000-8000-afff370b91d4",
+       "roleDefinitionId": "f0000000-0000-4000-8000-d8abcf2160c7",
        "type": "RBAC"
       }
      ],
@@ -76231,8 +76230,8 @@
        ],
        "reason": "Policy",
        "result": "Granted",
-       "roleAssignmentId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
-       "roleDefinitionId": "11bb11bb-cc22-dd33-ee44-55ff55ff55ff",
+       "roleAssignmentId": "f0000000-0000-4000-8000-afff370b91d4",
+       "roleDefinitionId": "f0000000-0000-4000-8000-d8abcf2160c7",
        "type": "RBAC"
       }
      ],
@@ -76892,8 +76891,8 @@
          "type": "User"
         }
        ],
-       "roleAssignmentId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
-       "roleDefinitionId": "11bb11bb-cc22-dd33-ee44-55ff55ff55ff",
+       "roleAssignmentId": "f0000000-0000-4000-8000-afff370b91d4",
+       "roleDefinitionId": "f0000000-0000-4000-8000-d8abcf2160c7",
        "reason": "Policy",
        "result": "Granted",
        "type": "RBAC"
@@ -77082,8 +77081,8 @@
          "type": "User"
         }
        ],
-       "roleAssignmentId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
-       "roleDefinitionId": "11bb11bb-cc22-dd33-ee44-55ff55ff55ff",
+       "roleAssignmentId": "f0000000-0000-4000-8000-afff370b91d4",
+       "roleDefinitionId": "f0000000-0000-4000-8000-d8abcf2160c7",
        "reason": "Policy",
        "result": "Granted",
        "type": "RBAC"
@@ -77272,8 +77271,8 @@
          "type": "User"
         }
        ],
-       "roleAssignmentId": "00aa00aa-bb11-cc22-dd33-44ee44ee44ee",
-       "roleDefinitionId": "11bb11bb-cc22-dd33-ee44-55ff55ff55ff",
+       "roleAssignmentId": "f0000000-0000-4000-8000-afff370b91d4",
+       "roleDefinitionId": "f0000000-0000-4000-8000-d8abcf2160c7",
        "reason": "Policy",
        "result": "Granted",
        "type": "RBAC"
@@ -82401,7 +82400,7 @@
      "definedTags": {},
      "identity": {},
      "request": {
-      "id": "4ed6bf65-b952-4805-8641-29277d1fd9d2"
+      "id": "f0000000-0000-4000-8000-718e52682c91"
      },
      "response": {},
      "stateChange": {
@@ -82524,7 +82523,7 @@
      "definedTags": {},
      "identity": {},
      "request": {
-      "id": "4ed6bf65-b952-4805-8641-29277d1fd9d2"
+      "id": "f0000000-0000-4000-8000-718e52682c91"
      },
      "response": {},
      "stateChange": {
@@ -82647,7 +82646,7 @@
      "definedTags": {},
      "identity": {},
      "request": {
-      "id": "4ed6bf65-b952-4805-8641-29277d1fd9d2"
+      "id": "f0000000-0000-4000-8000-718e52682c91"
      },
      "response": {},
      "stateChange": {
@@ -82770,7 +82769,7 @@
      "definedTags": {},
      "identity": {},
      "request": {
-      "id": "4ed6bf65-b952-4805-8641-29277d1fd9d2"
+      "id": "f0000000-0000-4000-8000-718e52682c91"
      },
      "response": {},
      "stateChange": {
@@ -82893,7 +82892,7 @@
      "definedTags": {},
      "identity": {},
      "request": {
-      "id": "4ed6bf65-b952-4805-8641-29277d1fd9d2"
+      "id": "f0000000-0000-4000-8000-718e52682c91"
      },
      "response": {},
      "stateChange": {
@@ -83016,7 +83015,7 @@
      "definedTags": {},
      "identity": {},
      "request": {
-      "id": "4ed6bf65-b952-4805-8641-29277d1fd9d2"
+      "id": "f0000000-0000-4000-8000-718e52682c91"
      },
      "response": {},
      "stateChange": {
