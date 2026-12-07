@@ -345,9 +345,13 @@ Activity, Task Scheduler, ESENT, and Windows DNS Server analytic events.
   `Microsoft.Sql/servers/databases` → `Microsoft.Sql` / `servers/databases`,
   the type name kept whole rather than re-split further, since a nested
   ARM resource type can itself contain more slashes. Populated on the
-  878 of 946 rows whose `resource_type` actually contains a `/`; the other
-  68 are non-ARM platforms' own pseudo-resource-type labels — `Tenant`,
-  `Subscription`, `Devices`, and the like — that were never a real
+  863 of 946 rows whose `resource_type` is an ARM-shaped `Namespace/type`
+  (a `/` and no spaces); the other 83 are non-ARM platforms' own
+  pseudo-resource-type labels — `Tenant`, `Subscription`, `Devices`, and
+  the like, including 15 rows whose label merely contains a slash
+  (`SharePoint Online / OneDrive`, `Subscription / Tenant`,
+  `Email / Collaboration`, `SaaS / Cloud Apps`, `Dynamics 365 /
+  Dataverse`, split by mistake until `1.7.1`) — that were never a real
   provider namespace to split, plus one single `Microsoft.AzureArcData`
   row whose `resource_type` is a bare namespace with no type suffix
   recorded at all), `azure_service_category` /

@@ -6448,8 +6448,7 @@
      "resource_types": [],
      "links": [
       "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log",
-      "https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-processing-rules",
-      "https://learn.microsoft.com/en-us/rest/API/monitor/alertsmanagement/alerts/gethistory"
+      "https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-processing-rules"
      ]
     },
     {
@@ -6462,8 +6461,7 @@
      "resource_types": [],
      "links": [
       "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log",
-      "https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-processing-rules",
-      "https://learn.microsoft.com/en-us/rest/API/monitor/alertsmanagement/alerts/gethistory"
+      "https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/alerts-processing-rules"
      ]
     },
     {
@@ -6474,9 +6472,7 @@
      "validation": "Use alert history for Fired/Resolved, New/Acknowledged/Closed and applied action rules. Export required evidence through supported APIs rather than assuming it is automatically in Log Analytics.",
      "mapping_scope": "",
      "resource_types": [],
-     "links": [
-      "https://learn.microsoft.com/en-us/rest/API/monitor/alertsmanagement/alerts/gethistory"
-     ]
+     "links": []
     },
     {
      "row": 24,

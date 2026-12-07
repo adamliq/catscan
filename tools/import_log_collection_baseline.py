@@ -48,6 +48,12 @@ CLOUD_LOGS_CSV = REPO_ROOT / 'windows' / 'data' / 'cloud_logs.csv'
 MATRICES_JSON = REPO_ROOT / 'windows' / 'data' / 'coverage_matrices.json'
 SOURCE_URL = 'https://adamliq.github.io/microsoftcloud-trace/environment-log-collection-baseline-v32.html'
 
+# Reference links in the baseline that no longer resolve (checked
+# 2026-12-07); dropped on import until the baseline itself is corrected.
+DEAD_LINKS = {
+    'https://learn.microsoft.com/en-us/rest/API/monitor/alertsmanagement/alerts/gethistory',
+}
+
 BASELINE_COLUMNS = ['log_analytics_table', 'export_cost', 'portal_service', 'portal_categories',
                     'portal_path', 'portal_match_method', 'portal_notes']
 
@@ -81,7 +87,9 @@ def diagnostic_index(data):
                 'portal_notes': clean(g.get('notes')),
             }
             for rt in c.get('resourceTypes') or []:
-                key = (rt.lower(), clean(c['title']).lower())
+                # the baseline wraps a few retired-service category names in
+                # markdown backticks; cloud_logs.csv doesn't
+                key = (rt.lower(), clean(c['title']).replace('`', '').lower())
                 if key in idx and idx[key] != values:
                     raise ValueError(f'conflicting baseline values for {key}')
                 idx[key] = values
@@ -109,7 +117,7 @@ def build_matrices(data):
                 'validation': clean(c.get('validation')),
                 'mapping_scope': clean(c.get('mappingScope')),
                 'resource_types': [clean(t) for t in c.get('resourceTypes') or []],
-                'links': [clean(u) for u in c.get('links') or []],
+                'links': [clean(u) for u in c.get('links') or [] if clean(u) not in DEAD_LINKS],
             })
     out = []
     for mx in sorted(matrices.values(), key=lambda m: m['platform'].lower()):
