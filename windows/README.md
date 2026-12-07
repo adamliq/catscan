@@ -414,7 +414,7 @@ Activity, Task Scheduler, ESENT, and Windows DNS Server analytic events.
 
   It also has an Export button, matching the Events tab's own in style
   and in the fields it mirrors — a format choice (JSON/CSV), a per-field
-  checklist (all fifteen CSV columns, all on by default), and a download that
+  checklist (all twenty-two CSV columns, all on by default), and a download that
   exports exactly what's currently filtered/searched, including the
   Resource type and Documented-only filters. Reuses that export's generic
   helpers (`winCsvCell()`/`winToCsv()`/`winTriggerDownload()`/
@@ -438,6 +438,34 @@ Activity, Task Scheduler, ESENT, and Windows DNS Server analytic events.
   exports), Microsoft 365's own record-type list is larger than the 28
   covered here, and none of these seven platforms stand still — all of
   them ship new log sources on an ongoing basis.
+- `data/cloud_logs.csv`'s last seven columns — `log_analytics_table`,
+  `export_cost` (Yes/No: Azure Monitor's "costs to export" flag),
+  `portal_service`, `portal_categories`, `portal_path` (the Azure portal
+  click-path to the resource's Diagnostic settings), `portal_match_method`
+  (`exactType`, `parentType`, `serviceName`, `portalHub` or `inferred`:
+  how the resource type was mapped to its portal service; anything but
+  `exactType` is unverified guidance, and the detail view says so) and
+  `portal_notes` (retired / preview / prerequisites) — come from the
+  [Environment log-collection baseline](https://adamliq.github.io/microsoftcloud-trace/environment-log-collection-baseline-v32.html)
+  (v32), imported by `tools/import_log_collection_baseline.py`, joined on
+  `resource_type` + `category`. All 830 of the baseline's diagnostic
+  categories matched an existing row exactly (no conflicts, none left
+  over); the other 116 rows (non-ARM platforms, plus Azure rows the
+  baseline's 21 August 2026 diagnostic reference doesn't list) leave these
+  blank. Rerun the importer against a saved copy of a newer baseline page,
+  then `tools/build_cloud_logs.py`.
+- `data/coverage_matrices.json` — the same baseline's 26 per-platform
+  evidence-source matrices (Microsoft 365, Entra, Defender, Purview,
+  Sentinel, Fabric, Power Platform, Dynamics 365, Copilot Studio, Azure
+  DevOps, GitHub Enterprise Cloud, Azure Monitor, Azure workloads and
+  more): rows are a platform's scopes, columns its evidence sources, and
+  each of the 2,651 populated cells carries `mapping`, `coverage`,
+  `validation`, `mapping_scope`, `resource_types` and reference `links`.
+  Browsed in the Coverage matrices tab; also written by
+  `tools/import_log_collection_baseline.py`. The baseline page's own
+  planning state (per-environment requirements and verification status)
+  is deliberately not imported: it lives in each visitor's browser and is
+  that tool's job.
 - `data/cloud_logs_export_samples.json` — row-aligned with
   `cloud_logs.csv` (same order; `resource_type` + `category` repeated on
   each record, and `tools/build_cloud_logs.py --check` fails if they
