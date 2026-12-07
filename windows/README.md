@@ -438,6 +438,22 @@ Activity, Task Scheduler, ESENT, and Windows DNS Server analytic events.
   exports), Microsoft 365's own record-type list is larger than the 28
   covered here, and none of these seven platforms stand still — all of
   them ship new log sources on an ongoing basis.
+- `data/cloud_logs_export_samples.json` — row-aligned with
+  `cloud_logs.csv` (same order; `resource_type` + `category` repeated on
+  each record, and `tools/build_cloud_logs.py --check` fails if they
+  drift). For each category: what one exported record looks like when
+  Diagnostic settings sends it to a Storage account (`PT1H.json`, one JSON
+  object per line) or an Event Hub (`{"records":[...]}`), or the
+  equivalent native export for non-diagnostic-settings sources. Fields:
+  `export_mechanism`, `evidence` (`documented_sample` / `documented_schema`
+  / `inferred`, defined in the file's own `evidence_levels` header),
+  `storage_path`, `event_hub_wrapper`, `sample_record` (one record,
+  fictional values, real field names and nesting as far as the evidence
+  allows), `properties_fields`, `sources`, `notes` (wire quirks,
+  differences from the Log Analytics columns, retired/legacy status).
+  The Cloud logs tab's detail view loads it lazily and shows it under
+  "Diagnostic settings export". Researched separately from this file's
+  own rows; see the root README's `1.6.36` entry.
 - `data/cloud_actions.csv` / `.json` — a companion to `cloud_logs.csv`
   above, one level more granular: where that file lists log *categories*
   (`AuditLogs`, `SignInLogs`, …), this lists the individual *operations*
