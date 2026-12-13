@@ -451,7 +451,7 @@
     "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/resource-logs-schema",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log"
    ],
-   "notes": "Advisor recommendations. REST sample transformed via mapping table; recommendationType/recommendationName are inferred extras."
+   "notes": "Advisor recommendations. REST sample transformed via mapping table; recommendationType/recommendationName are inferred extras. Fields not on the cited pages (from observed exports or general knowledge; unverified): recommendationType, recommendationName."
   },
   {
    "resource_type": "Subscription",
@@ -775,7 +775,7 @@
     },
     {
      "name": "properties.additionalDetails",
-     "type": "object",
+     "type": "array",
      "description": "Indicates additional details on the activity."
     },
     {
@@ -825,7 +825,7 @@
     },
     {
      "name": "properties.targetResources",
-     "type": "object",
+     "type": "array",
      "description": "Indicates information on which resource was changed due to the activity. Target Resource Type can be User Device Directo"
     }
    ],
@@ -3136,7 +3136,7 @@
     },
     {
      "name": "properties.keyIds",
-     "type": "object",
+     "type": "array",
      "description": "The unique identifier (GUID) for the key credential associated with the risk detection."
     },
     {
@@ -3482,7 +3482,7 @@
     },
     {
      "name": "properties.additionalDetails",
-     "type": "object",
+     "type": "array",
      "description": "Indicates additional details on the activity."
     },
     {
@@ -3532,7 +3532,7 @@
     },
     {
      "name": "properties.targetResources",
-     "type": "object",
+     "type": "array",
      "description": "Indicates information on which resource was changed due to the activity. Target Resource Type can be User Device Directo"
     }
    ],
@@ -3854,7 +3854,7 @@
     "https://learn.microsoft.com/azure/storage/queues/monitor-queue-storage-reference",
     "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-storage-storageaccounts-blobservices-logs"
    ],
-   "notes": "IMPORTANT: StorageRead/Write/Delete do not exist on the account resource (Microsoft.Storage/storageAccounts) itself; they are emitted per service sub-resource (blobServices/queueServices/tableServices/fileServices, each '/default'). The account-level diagnostic setting only offers metrics (Transaction, Capacity). Sample shown for blob. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns."
+   "notes": "IMPORTANT: StorageRead/Write/Delete do not exist on the account resource (Microsoft.Storage/storageAccounts) itself; they are emitted per service sub-resource (blobServices/queueServices/tableServices/fileServices, each '/default'). The account-level diagnostic setting only offers metrics (Transaction, Capacity). Sample shown for blob. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns. Microsoft publishes this record as three JSON fragments (top-level fields, identity, properties) with example values; the sample joins them into one record."
   },
   {
    "resource_type": "Microsoft.Storage/storageAccounts",
@@ -4044,7 +4044,7 @@
     "https://learn.microsoft.com/azure/storage/queues/monitor-queue-storage-reference",
     "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-storage-storageaccounts-blobservices-logs"
    ],
-   "notes": "IMPORTANT: StorageRead/Write/Delete do not exist on the account resource (Microsoft.Storage/storageAccounts) itself; they are emitted per service sub-resource (blobServices/queueServices/tableServices/fileServices, each '/default'). The account-level diagnostic setting only offers metrics (Transaction, Capacity). Sample shown for blob. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns."
+   "notes": "IMPORTANT: StorageRead/Write/Delete do not exist on the account resource (Microsoft.Storage/storageAccounts) itself; they are emitted per service sub-resource (blobServices/queueServices/tableServices/fileServices, each '/default'). The account-level diagnostic setting only offers metrics (Transaction, Capacity). Sample shown for blob. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns. Microsoft publishes this record as three JSON fragments (top-level fields, identity, properties) with example values; the sample joins them into one record."
   },
   {
    "resource_type": "Microsoft.Storage/storageAccounts",
@@ -4234,7 +4234,7 @@
     "https://learn.microsoft.com/azure/storage/queues/monitor-queue-storage-reference",
     "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-storage-storageaccounts-blobservices-logs"
    ],
-   "notes": "IMPORTANT: StorageRead/Write/Delete do not exist on the account resource (Microsoft.Storage/storageAccounts) itself; they are emitted per service sub-resource (blobServices/queueServices/tableServices/fileServices, each '/default'). The account-level diagnostic setting only offers metrics (Transaction, Capacity). Sample shown for blob. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns."
+   "notes": "IMPORTANT: StorageRead/Write/Delete do not exist on the account resource (Microsoft.Storage/storageAccounts) itself; they are emitted per service sub-resource (blobServices/queueServices/tableServices/fileServices, each '/default'). The account-level diagnostic setting only offers metrics (Transaction, Capacity). Sample shown for blob. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns. Microsoft publishes this record as three JSON fragments (top-level fields, identity, properties) with example values; the sample joins them into one record."
   },
   {
    "resource_type": "Microsoft.Storage/storageAccounts",
@@ -4301,7 +4301,7 @@
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "SQLInsights",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-sqlinsights/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -4405,13 +4405,13 @@
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs",
     "https://learn.microsoft.com/azure/azure-sql/database/intelligent-insights-use-diagnostics-log"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Intelligent Insights: the dedicated doc shows LA-flavoured fragments (issueId_d, detections_s ...); detections/impact are JSON arrays (may be serialized as strings); \"intervalEndTme\" typo is as documented. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Intelligent Insights: the dedicated doc shows LA-flavoured fragments (issueId_d, detections_s ...); detections/impact are JSON arrays (may be serialized as strings); \"intervalEndTme\" typo is as documented. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "AutomaticTuning",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-automatictuning/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -4523,13 +4523,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. AutomaticTuning has no documented OperationName; value is a guess. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. AutomaticTuning has no documented OperationName; value is a guess. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "QueryStoreRuntimeStatistics",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-querystoreruntimestatistics/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -4749,13 +4749,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "QueryStoreWaitStatistics",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-querystorewaitstatistics/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -4897,13 +4897,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "Errors",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-errors/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -4991,13 +4991,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. LA has unsuffixed Message and Severity columns, so those keys are PascalCase on the wire; casing unverified. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. LA has unsuffixed Message and Severity columns, so those keys are PascalCase on the wire; casing unverified. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "Blocks",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-blocks/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -5067,13 +5067,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "Timeouts",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-timeouts/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -5137,13 +5137,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "DatabaseWaitStatistics",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-databasewaitstatistics/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -5231,7 +5231,7 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.ContainerService/managedClusters",
@@ -15499,12 +15499,12 @@
     },
     {
      "name": "LogonType",
-     "type": "object",
+     "type": "integer",
      "description": "Indicates the type of user who accessed the mailbox and performed the operation that was logged."
     },
     {
      "name": "InternalLogonType",
-     "type": "object",
+     "type": "integer",
      "description": "Reserved for internal use."
     },
     {
@@ -15946,12 +15946,12 @@
     },
     {
      "name": "LogonType",
-     "type": "object",
+     "type": "integer",
      "description": "Indicates the type of user who accessed the mailbox and performed the operation that was logged."
     },
     {
      "name": "InternalLogonType",
-     "type": "object",
+     "type": "integer",
      "description": "Reserved for internal use."
     },
     {
@@ -16301,12 +16301,12 @@
     },
     {
      "name": "LogonType",
-     "type": "object",
+     "type": "integer",
      "description": "Indicates the type of user who accessed the mailbox and performed the operation that was logged."
     },
     {
      "name": "InternalLogonType",
-     "type": "object",
+     "type": "integer",
      "description": "Reserved for internal use."
     },
     {
@@ -16760,12 +16760,12 @@
     },
     {
      "name": "ItemType",
-     "type": "number",
+     "type": "string",
      "description": "The type of object that was accessed or modified. See the [ItemType](#itemtype) table for details on the types of object"
     },
     {
      "name": "EventSource",
-     "type": "number",
+     "type": "string",
      "description": "Identifies that an event occurred in SharePoint. Possible values are **SharePoint** or **ObjectModel**."
     },
     {
@@ -16883,7 +16883,7 @@
     "https://learn.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema",
     "https://learn.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-reference"
    ],
-   "notes": "Unified audit (Purview) record via the Office 365 Management Activity API: flat PascalCase JSON, no 'properties' wrapper; common schema fields + workload-specific fields at top level (properties_fields therefore list top-level names). RecordType is an integer on the wire; the catalogue category is the AuditLogRecordType member name. The only full sample on the reference page is an AzureActiveDirectory (RecordType 8/9) record; this sample was assembled from the schema tables. OneDrive file activity uses the same record type with Workload 'OneDrive'. Extra observed fields (IsManagedDevice, BrowserName, Platform, GeoLocation, CorrelationId...) are not all in the schema table."
+   "notes": "Unified audit (Purview) record via the Office 365 Management Activity API: flat PascalCase JSON, no 'properties' wrapper; common schema fields + workload-specific fields at top level (properties_fields therefore list top-level names). RecordType is an integer on the wire; the catalogue category is the AuditLogRecordType member name. The only full sample on the reference page is an AzureActiveDirectory (RecordType 8/9) record; this sample was assembled from the schema tables. OneDrive file activity uses the same record type with Workload 'OneDrive'. Extra observed fields (IsManagedDevice, BrowserName, Platform, GeoLocation, CorrelationId...) are not all in the schema table. Fields not on the cited pages (from observed exports or general knowledge; unverified): WebId, HighPriorityMediaProcessing, IsManagedDevice, AuthenticationType, BrowserName, BrowserVersion, DeviceDisplayName."
   },
   {
    "resource_type": "SharePoint Online / OneDrive",
@@ -17008,12 +17008,12 @@
     },
     {
      "name": "ItemType",
-     "type": "number",
+     "type": "string",
      "description": "The type of object that was accessed or modified. See the [ItemType](#itemtype) table for details on the types of object"
     },
     {
      "name": "EventSource",
-     "type": "number",
+     "type": "string",
      "description": "Identifies that an event occurred in SharePoint. Possible values are **SharePoint** or **ObjectModel**."
     },
     {
@@ -17231,12 +17231,12 @@
     },
     {
      "name": "ItemType",
-     "type": "number",
+     "type": "string",
      "description": "The type of object that was accessed or modified. See the [ItemType](#itemtype) table for details on the types of object"
     },
     {
      "name": "EventSource",
-     "type": "number",
+     "type": "string",
      "description": "Identifies that an event occurred in SharePoint. Possible values are **SharePoint** or **ObjectModel**."
     },
     {
@@ -17554,7 +17554,7 @@
     },
     {
      "name": "Members[].Role",
-     "type": "object",
+     "type": "integer",
      "description": "The role of the user within the team."
     },
     {
@@ -18262,7 +18262,7 @@
     },
     {
      "name": "SharePointMetaData",
-     "type": "number",
+     "type": "object",
      "description": "Describes metadata about the document in SharePoint or OneDrive that contained the sensitive information."
     },
     {
@@ -19010,12 +19010,12 @@
     },
     {
      "name": "Policy",
-     "type": "object",
+     "type": "integer",
      "description": "The type of threat policy (for example, **Anti-spam** or **Anti-phish**) and related action type (for example, **High Co"
     },
     {
      "name": "Policy",
-     "type": "object",
+     "type": "integer",
      "description": "The action configured in the threat policy (for example, **Move to Junk Mail folder** or **Quarantine**) relevant to the"
     },
     {
@@ -24187,7 +24187,7 @@
     },
     {
      "name": "properties.ActivityObjects",
-     "type": "object",
+     "type": "array",
      "description": ""
     },
     {
@@ -24227,7 +24227,7 @@
     },
     {
      "name": "properties.IPTags",
-     "type": "object",
+     "type": "array",
      "description": ""
     },
     {
@@ -24237,7 +24237,7 @@
     },
     {
      "name": "properties.UserAgentTags",
-     "type": "object",
+     "type": "array",
      "description": ""
     },
     {
@@ -24257,7 +24257,7 @@
     },
     {
      "name": "properties.UncommonForUser",
-     "type": "object",
+     "type": "array",
      "description": ""
     },
     {
@@ -25464,7 +25464,7 @@
     "https://learn.microsoft.com/en-us/rest/api/azure/devops/audit/audit-log/query?view=azure-devops-rest-7.1",
     "https://learn.microsoft.com/en-us/azure/devops/organizations/audit/azure-devops-auditing"
    ],
-   "notes": "Azure DevOps audit streaming (Organization settings > Auditing > Streams) targets Splunk (HEC), Azure Monitor Logs (AzureDevOpsAuditing table) or Azure Event Grid (Event Grid schema only); events are batched every <=30 min. No storage-account/diagnostic-settings path. The audit entry shape (DecoratedAuditLogEntry, camelCase) is documented with a sample on the Audit Log Query REST page; the stream payload is assumed to carry the same entry as Event Grid 'data' - the Event Grid eventType/subject values are NOT documented (inferred)."
+   "notes": "Azure DevOps audit streaming (Organization settings > Auditing > Streams) targets Splunk (HEC), Azure Monitor Logs (AzureDevOpsAuditing table) or Azure Event Grid (Event Grid schema only); events are batched every <=30 min. No storage-account/diagnostic-settings path. The audit entry shape (DecoratedAuditLogEntry, camelCase) is documented with a sample on the Audit Log Query REST page; the stream payload is assumed to carry the same entry as Event Grid 'data' - the Event Grid eventType/subject values are NOT documented (inferred). Fields not on the cited pages (from observed exports or general knowledge; unverified): subject, eventType, eventTime, RepoId, RepoName, dataVersion, metadataVersion."
   },
   {
    "resource_type": "Organization",
@@ -25538,7 +25538,7 @@
     "https://learn.microsoft.com/en-us/rest/api/azure/devops/audit/audit-log/query?view=azure-devops-rest-7.1",
     "https://learn.microsoft.com/en-us/azure/devops/organizations/audit/azure-devops-auditing"
    ],
-   "notes": "Not a separate log/record type: the Category (create/modify/remove/execute/access) x Area (Git, Pipelines, Permissions, Policy, Token, ...) taxonomy classifies the AzureDevOpsAuditing entries via data.category / data.area / data.actionId; filter on those fields. Azure DevOps audit streaming (Organization settings > Auditing > Streams) targets Splunk (HEC), Azure Monitor Logs (AzureDevOpsAuditing table) or Azure Event Grid (Event Grid schema only); events are batched every <=30 min. No storage-account/diagnostic-settings path. The audit entry shape (DecoratedAuditLogEntry, camelCase) is documented with a sample on the Audit Log Query REST page; the stream payload is assumed to carry the same entry as Event Grid 'data' - the Event Grid eventType/subject values are NOT documented (inferred)."
+   "notes": "Not a separate log/record type: the Category (create/modify/remove/execute/access) x Area (Git, Pipelines, Permissions, Policy, Token, ...) taxonomy classifies the AzureDevOpsAuditing entries via data.category / data.area / data.actionId; filter on those fields. Azure DevOps audit streaming (Organization settings > Auditing > Streams) targets Splunk (HEC), Azure Monitor Logs (AzureDevOpsAuditing table) or Azure Event Grid (Event Grid schema only); events are batched every <=30 min. No storage-account/diagnostic-settings path. The audit entry shape (DecoratedAuditLogEntry, camelCase) is documented with a sample on the Audit Log Query REST page; the stream payload is assumed to carry the same entry as Event Grid 'data' - the Event Grid eventType/subject values are NOT documented (inferred). Fields not on the cited pages (from observed exports or general knowledge; unverified): subject, eventType, eventTime, RepoId, RepoName, dataVersion, metadataVersion."
   },
   {
    "resource_type": "Pipeline Runs",
@@ -25782,7 +25782,7 @@
     },
     {
      "name": "DatasetName",
-     "type": "boolean",
+     "type": "string",
      "description": "The name of the dataset where the event occurred."
     },
     {
@@ -25807,7 +25807,7 @@
     },
     {
      "name": "ReportName",
-     "type": "boolean",
+     "type": "string",
      "description": "The name of the report where the event occurred."
     },
     {
@@ -25822,7 +25822,7 @@
     },
     {
      "name": "WorkSpaceName",
-     "type": "boolean",
+     "type": "string",
      "description": "The name of the workspace where the event occurred."
     }
    ],
@@ -25831,7 +25831,7 @@
     "https://learn.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-reference",
     "https://learn.microsoft.com/en-us/fabric/admin/track-user-activities"
    ],
-   "notes": "Unified audit (Purview) record via the Office 365 Management Activity API: flat PascalCase JSON, no 'properties' wrapper; common schema fields + workload-specific fields at top level (properties_fields therefore list top-level names). RecordType is an integer on the wire; the catalogue category is the AuditLogRecordType member name. The only full sample on the reference page is an AzureActiveDirectory (RecordType 8/9) record; this sample was assembled from the schema tables. Many observed Power BI fields (WorkspaceId, ArtifactId, IsSuccess, RequestId, ConsumptionMethod...) are not in the schema table but appear in records; the Power BI admin Activity Events REST API returns a near-identical shape."
+   "notes": "Unified audit (Purview) record via the Office 365 Management Activity API: flat PascalCase JSON, no 'properties' wrapper; common schema fields + workload-specific fields at top level (properties_fields therefore list top-level names). RecordType is an integer on the wire; the catalogue category is the AuditLogRecordType member name. The only full sample on the reference page is an AzureActiveDirectory (RecordType 8/9) record; this sample was assembled from the schema tables. Many observed Power BI fields (WorkspaceId, ArtifactId, IsSuccess, RequestId, ConsumptionMethod...) are not in the schema table but appear in records; the Power BI admin Activity Events REST API returns a near-identical shape. Fields not on the cited pages (from observed exports or general knowledge; unverified): WorkspaceId, DatasetId, ReportId, ArtifactId, ArtifactName, IsSuccess, ReportType, ActivityId, DistributionMethod, ConsumptionMethod."
   },
   {
    "resource_type": "Dynamics 365 / Dataverse",
@@ -26176,7 +26176,7 @@
     },
     {
      "name": "WorkSpaceName",
-     "type": "boolean",
+     "type": "string",
      "description": "The name of the workspace where the event occurred."
     }
    ],
@@ -29616,7 +29616,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AgFoodPlatform/farmBeats",
@@ -29676,7 +29676,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AgFoodPlatform/farmBeats",
@@ -29736,7 +29736,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AgFoodPlatform/farmBeats",
@@ -29796,7 +29796,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AgFoodPlatform/farmBeats",
@@ -29909,7 +29909,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AgFoodPlatform/farmBeats",
@@ -29969,7 +29969,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AgFoodPlatform/farmBeats",
@@ -30029,7 +30029,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AgFoodPlatform/farmBeats",
@@ -30089,7 +30089,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AgFoodPlatform/farmBeats",
@@ -30149,7 +30149,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AgFoodPlatform/farmBeats",
@@ -30209,7 +30209,7 @@
     "https://learn.microsoft.com/azure/data-manager-for-agri/how-to-set-up-audit-logs",
     "https://learn.microsoft.com/azure/azure-monitor/essentials/resource-logs-schema"
    ],
-   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\")."
+   "notes": "Field list (top-level common schema + properties.requestUri/partyId/dataPlaneResourceId/requestBody and JobProcessedLogs job/error fields) is from the ADMA logging page; no full sample is published. identity sub-field names (objectId/applicationId) and value types are assumed. The doc spells the job category \"jobProcessesLogs\" in one place and names AgriFood* resource-specific tables, while supported-logs maps these categories to AzureDiagnostics. operationName values from the doc tables (doc itself contains typos such as \"ingetsionJobs\"). Fields not on the cited pages (from observed exports or general knowledge; unverified): objectId, applicationId."
   },
   {
    "resource_type": "Microsoft.AnalysisServices/servers",
@@ -33152,7 +33152,7 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-classicnetwork-networksecuritygroups-logs"
    ],
-   "notes": "Category name literally contains spaces (catalogue shows it in backticks). No schema is published; sample is a guess modelled on the ARM NSG flow-event format. Classic (ASM) networking resources were retired with classic IaaS VMs (Sep 2023) / Cloud Services (classic) (Aug 2024), so this stream is effectively dead. How a category with spaces maps to the insights-logs- container name is unverified."
+   "notes": "Category name literally contains spaces. No schema is published; sample is a guess modelled on the ARM NSG flow-event format. Classic (ASM) networking resources were retired with classic IaaS VMs (Sep 2023) / Cloud Services (classic) (Aug 2024), so this stream is effectively dead. How a category with spaces maps to the insights-logs- container name is unverified."
   },
   {
    "resource_type": "Microsoft.CloudHealth/healthmodels",
@@ -33794,52 +33794,52 @@
    },
    "properties_fields": [
     {
-     "name": "None.time",
+     "name": "time",
      "type": "datetime",
      "description": ""
     },
     {
-     "name": "None.resourceId",
+     "name": "resourceId",
      "type": "string",
      "description": ""
     },
     {
-     "name": "None.category",
+     "name": "category",
      "type": "string",
      "description": ""
     },
     {
-     "name": "None.cacheNodeId",
+     "name": "cacheNodeId",
      "type": "string",
      "description": ""
     },
     {
-     "name": "None.hitRatioMbps",
+     "name": "hitRatioMbps",
      "type": "number",
      "description": ""
     },
     {
-     "name": "None.hitMbps",
+     "name": "hitMbps",
      "type": "number",
      "description": ""
     },
     {
-     "name": "None.missMbps",
+     "name": "missMbps",
      "type": "number",
      "description": ""
     },
     {
-     "name": "None.hits",
+     "name": "hits",
      "type": "number",
      "description": ""
     },
     {
-     "name": "None.misses",
+     "name": "misses",
      "type": "number",
      "description": ""
     },
     {
-     "name": "None.egressMbps",
+     "name": "egressMbps",
      "type": "number",
      "description": ""
     }
@@ -43730,7 +43730,7 @@
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-dbforpostgresql-servers-logs",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/resource-logs-schema"
    ],
-   "notes": "Single Server server logs. Retired service (Azure Database for PostgreSQL Single Server retired 2025-03-28). Historic docs listed AzureDiagnostics columns (prefix_s, Message, errorLevel_s, sqlerrcode_s, processId_d, LogicalServerName_s...); wire names assumed unsuffixed under properties. Category names in the catalogue row carry backticks (copied from markdown); real category is PostgreSQLLogs."
+   "notes": "Single Server server logs. Retired service (Azure Database for PostgreSQL Single Server retired 2025-03-28). Historic docs listed AzureDiagnostics columns (prefix_s, Message, errorLevel_s, sqlerrcode_s, processId_d, LogicalServerName_s...); wire names assumed unsuffixed under properties."
   },
   {
    "resource_type": "Microsoft.DBforPostgreSQL/servers",
@@ -43869,7 +43869,7 @@
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-dbforpostgresql-servers-logs",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/resource-logs-schema"
    ],
-   "notes": "Query Store runtime statistics (Single Server, retired 2025-03-28). Historic docs listed AzureDiagnostics columns (Query_id_s, Calls_s, Total_time_s, Mean_time_s, Rows_s, Shared_blks_*_s...); wire names assumed unsuffixed under properties, values likely strings. Category names in the catalogue row carry backticks (copied from markdown); real category is QueryStoreRuntimeStatistics."
+   "notes": "Query Store runtime statistics (Single Server, retired 2025-03-28). Historic docs listed AzureDiagnostics columns (Query_id_s, Calls_s, Total_time_s, Mean_time_s, Rows_s, Shared_blks_*_s...); wire names assumed unsuffixed under properties, values likely strings."
   },
   {
    "resource_type": "Microsoft.DBforPostgreSQL/servers",
@@ -43960,18 +43960,18 @@
     "https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-logs/microsoft-dbforpostgresql-servers-logs",
     "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/resource-logs-schema"
    ],
-   "notes": "Query Store wait statistics (Single Server, retired 2025-03-28). Historic docs listed AzureDiagnostics columns (Event_type_s, Event_s, Calls_s, Query_id_s...); wire names assumed unsuffixed under properties. Category names in the catalogue row carry backticks (copied from markdown); real category is QueryStoreWaitStatistics."
+   "notes": "Query Store wait statistics (Single Server, retired 2025-03-28). Historic docs listed AzureDiagnostics columns (Event_type_s, Event_s, Calls_s, Query_id_s...); wire names assumed unsuffixed under properties."
   },
   {
    "resource_type": "Microsoft.DBforPostgreSQL/serversv2",
    "category": "PostgreSQLLogs",
    "export_mechanism": "Diagnostic settings (resource log)",
    "evidence": "inferred",
-   "storage_path": "insights-logs-postgresqllogs/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.DBFORPOSTGRESQL/SERVERGROUPSV2/CONTOSO-CITUS/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
+   "storage_path": "insights-logs-postgresqllogs/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.DBFORPOSTGRESQL/SERVERSV2/CONTOSO-PG/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
     "time": "2026-11-02T14:05:31.1234567Z",
-    "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/CONTOSO-RG/PROVIDERS/MICROSOFT.DBFORPOSTGRESQL/SERVERGROUPSV2/CONTOSO-CITUS",
+    "resourceId": "/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/CONTOSO-RG/PROVIDERS/MICROSOFT.DBFORPOSTGRESQL/SERVERSV2/CONTOSO-PG",
     "category": "PostgreSQLLogs",
     "operationName": "LogEvent",
     "properties": {
@@ -44023,7 +44023,7 @@
     "https://learn.microsoft.com/azure/azure-monitor/reference/supported-logs/microsoft-dbforpostgresql-serversv2-logs",
     "https://learn.microsoft.com/azure/cosmos-db/postgresql/howto-logging"
    ],
-   "notes": "serversv2 (Azure Cosmos DB for PostgreSQL / Hyperscale Citus) category PostgreSQLLogs goes to AzureDiagnostics; no wire sample is published. Property names modelled on the Azure Database for PostgreSQL PostgreSQLLogs AzureDiagnostics columns (message_s, errorLevel_s, sqlerrcode_s, processId_d, prefix_s...) with suffixes removed; resource type path segment in resourceId may be SERVERGROUPSV2 rather than SERVERSV2. Category name in the CSV is wrapped in backticks (copied from docs)."
+   "notes": "serversv2 (Azure Cosmos DB for PostgreSQL / Hyperscale Citus) category PostgreSQLLogs goes to AzureDiagnostics; no wire sample is published. Property names modelled on the Azure Database for PostgreSQL PostgreSQLLogs AzureDiagnostics columns (message_s, errorLevel_s, sqlerrcode_s, processId_d, prefix_s...) with suffixes removed; Microsoft publishes a separate supported-logs page for serversv2 (distinct from serverGroupsv2), so the resourceId uses SERVERSV2."
   },
   {
    "resource_type": "Microsoft.DesktopVirtualization/appAttachPackages",
@@ -44844,9 +44844,9 @@
    },
    "properties_fields": [
     {
-     "name": "properties....",
+     "name": "properties.*",
      "type": "string",
-     "description": "service-specific field"
+     "description": "service-specific fields (not documented)"
     }
    ],
    "sources": [
@@ -48118,9 +48118,9 @@
    },
    "properties_fields": [
     {
-     "name": "properties....",
+     "name": "properties.*",
      "type": "string",
-     "description": "service-specific field"
+     "description": "service-specific fields (not documented)"
     }
    ],
    "sources": [
@@ -48149,9 +48149,9 @@
    },
    "properties_fields": [
     {
-     "name": "properties....",
+     "name": "properties.*",
      "type": "string",
-     "description": "service-specific field"
+     "description": "service-specific fields (not documented)"
     }
    ],
    "sources": [
@@ -49068,7 +49068,7 @@
    "resource_type": "Microsoft.EventGrid/topics",
    "category": "PublishFailures",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_sample",
+   "evidence": "documented_schema",
    "storage_path": "insights-logs-publishfailures/resourceId=/SUBSCRIPTIONS/00000000-0000-0000-0000-000000000000/RESOURCEGROUPS/CONTOSO-RG/PROVIDERS/MICROSOFT.EVENTGRID/TOPICS/CONTOSO-TOPIC/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -49094,7 +49094,7 @@
     "https://learn.microsoft.com/azure/event-grid/monitor-push-reference",
     "https://learn.microsoft.com/azure/event-grid/enable-diagnostic-logs-topic"
    ],
-   "notes": "Flat record: no properties bag; service fields (eventSubscriptionName, message) are top-level. Documented sample resourceId contains stray spaces. PublishFailures operationName not shown in docs (\"Publish\" is a guess); other fields per the shared publish/delivery failure schema."
+   "notes": "Flat record: no properties bag; service fields (eventSubscriptionName, message) are top-level. Documented sample resourceId contains stray spaces. PublishFailures operationName not shown in docs (\"Publish\" is a guess); other fields per the shared publish/delivery failure schema. Evidence set to documented_schema on re-check: Microsoft's only published sample is a DeliveryFailures record; this PublishFailures shape follows the shared field list."
   },
   {
    "resource_type": "Microsoft.EventHub/namespaces",
@@ -50193,9 +50193,9 @@
    },
    "properties_fields": [
     {
-     "name": "properties....",
+     "name": "properties.*",
      "type": "string",
-     "description": "service-specific field"
+     "description": "service-specific fields (not documented)"
     }
    ],
    "sources": [
@@ -56703,7 +56703,7 @@
     },
     {
      "name": "properties.responseCode",
-     "type": "number",
+     "type": "string",
      "description": "The final response code returned to the user."
     },
     {
@@ -58266,7 +58266,7 @@
     },
     {
      "name": "properties.Severity",
-     "type": "number",
+     "type": "string",
      "description": "Severity of the matched IDPS signature."
     },
     {
@@ -58887,17 +58887,17 @@
    "properties_fields": [
     {
      "name": "properties.AdditionalRecords",
-     "type": "object",
+     "type": "array",
      "description": "Array of additional resource records."
     },
     {
      "name": "properties.Answer",
-     "type": "object",
+     "type": "array",
      "description": "Array of answers for DNS query."
     },
     {
      "name": "properties.Authority",
-     "type": "object",
+     "type": "array",
      "description": "Array of authority DNS servers for DNS query."
     },
     {
@@ -67912,9 +67912,9 @@
    },
    "properties_fields": [
     {
-     "name": "properties....",
+     "name": "properties.*",
      "type": "string",
-     "description": "service-specific field"
+     "description": "service-specific fields (not documented)"
     }
    ],
    "sources": [
@@ -73299,7 +73299,7 @@
    "resource_type": "Microsoft.Sql/managedInstances",
    "category": "DevOpsOperationsAudit",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-devopsoperationsaudit/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/MANAGEDINSTANCES/CONTOSO-SQLMI/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -73579,13 +73579,13 @@
     "https://learn.microsoft.com/azure/azure-sql/database/auditing-microsoft-support-operations",
     "https://learn.microsoft.com/azure/azure-sql/managed-instance/auditing-configure"
    ],
-   "notes": "Audit field names from \"SQL Database audit log format\" (blob .xel names; Event Hubs/LA names are the same with _s/_d/_t/_g suffixes in LA). Wire nesting (envelope + properties{...}, operationName \"AuditEvent\", top-level originalEventTimestamp/LogicalServerName/SubscriptionId/ResourceGroup) is not shown in Microsoft docs and is inferred from typical captures. On MI the audit is configured via T-SQL CREATE SERVER AUDIT TO EXTERNAL_MONITOR + diagnostic setting; storage-account auditing writes .xel files to container sqldbauditlogs (not PT1H.json). The doc says the Event Hub payload is \"captured in the body of Apache Avro events\" (refers to Event Hubs Capture). action_id is padded to 4 chars (\"BCM \"). DevOpsOperationsAudit = Microsoft support operations audit; same audit schema."
+   "notes": "Audit field names from \"SQL Database audit log format\" (blob .xel names; Event Hubs/LA names are the same with _s/_d/_t/_g suffixes in LA). Wire nesting (envelope + properties{...}, operationName \"AuditEvent\", top-level originalEventTimestamp/LogicalServerName/SubscriptionId/ResourceGroup) is not shown in Microsoft docs and is inferred from typical captures. On MI the audit is configured via T-SQL CREATE SERVER AUDIT TO EXTERNAL_MONITOR + diagnostic setting; storage-account auditing writes .xel files to container sqldbauditlogs (not PT1H.json). The doc says the Event Hub payload is \"captured in the body of Apache Avro events\" (refers to Event Hubs Capture). action_id is padded to 4 chars (\"BCM \"). DevOpsOperationsAudit = Microsoft support operations audit; same audit schema. Evidence set to inferred on re-check: audit-log-format documents the audit field names (blob/.xel names, and Log Analytics names with _s/_d suffixes) but not how they are named or nested in an Event Hub record, so the wire shape here is inferred."
   },
   {
    "resource_type": "Microsoft.Sql/managedInstances",
    "category": "ResourceUsageStats",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-resourceusagestats/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/MANAGEDINSTANCES/CONTOSO-SQLMI/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -73652,13 +73652,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#resource-usage-stats-for-managed-instances"
    ],
-   "notes": "Field names from the documented AzureDiagnostics column list (SKU_s, virtual_core_count_s, avg_cpu_percent_s, ...; LogicalServerName_s) with suffixes stripped; values are strings (_s). Top-level LogicalServerName/SubscriptionId/ResourceGroup and operationName are assumptions based on Azure SQL diagnostic record conventions."
+   "notes": "Field names from the documented AzureDiagnostics column list (SKU_s, virtual_core_count_s, avg_cpu_percent_s, ...; LogicalServerName_s) with suffixes stripped; values are strings (_s). Top-level LogicalServerName/SubscriptionId/ResourceGroup and operationName are assumptions based on Azure SQL diagnostic record conventions. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/managedInstances",
    "category": "SQLSecurityAuditEvents",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-sqlsecurityauditevents/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/MANAGEDINSTANCES/CONTOSO-SQLMI/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -73938,13 +73938,13 @@
     "https://learn.microsoft.com/azure/azure-sql/database/auditing-microsoft-support-operations",
     "https://learn.microsoft.com/azure/azure-sql/managed-instance/auditing-configure"
    ],
-   "notes": "Audit field names from \"SQL Database audit log format\" (blob .xel names; Event Hubs/LA names are the same with _s/_d/_t/_g suffixes in LA). Wire nesting (envelope + properties{...}, operationName \"AuditEvent\", top-level originalEventTimestamp/LogicalServerName/SubscriptionId/ResourceGroup) is not shown in Microsoft docs and is inferred from typical captures. On MI the audit is configured via T-SQL CREATE SERVER AUDIT TO EXTERNAL_MONITOR + diagnostic setting; storage-account auditing writes .xel files to container sqldbauditlogs (not PT1H.json). The doc says the Event Hub payload is \"captured in the body of Apache Avro events\" (refers to Event Hubs Capture). action_id is padded to 4 chars (\"BCM \")."
+   "notes": "Audit field names from \"SQL Database audit log format\" (blob .xel names; Event Hubs/LA names are the same with _s/_d/_t/_g suffixes in LA). Wire nesting (envelope + properties{...}, operationName \"AuditEvent\", top-level originalEventTimestamp/LogicalServerName/SubscriptionId/ResourceGroup) is not shown in Microsoft docs and is inferred from typical captures. On MI the audit is configured via T-SQL CREATE SERVER AUDIT TO EXTERNAL_MONITOR + diagnostic setting; storage-account auditing writes .xel files to container sqldbauditlogs (not PT1H.json). The doc says the Event Hub payload is \"captured in the body of Apache Avro events\" (refers to Event Hubs Capture). action_id is padded to 4 chars (\"BCM \"). Evidence set to inferred on re-check: audit-log-format documents the audit field names (blob/.xel names, and Log Analytics names with _s/_d suffixes) but not how they are named or nested in an Event Hub record, so the wire shape here is inferred."
   },
   {
    "resource_type": "Microsoft.Sql/managedInstances/databases",
    "category": "Errors",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-errors/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/MANAGEDINSTANCES/CONTOSO-MI/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -74032,13 +74032,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Managed Instance database: resourceId .../MANAGEDINSTANCES/{mi}/DATABASES/{db}; ElasticPoolName not applicable. LA has unsuffixed Message and Severity columns, so those keys are PascalCase on the wire; casing unverified. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Managed Instance database: resourceId .../MANAGEDINSTANCES/{mi}/DATABASES/{db}; ElasticPoolName not applicable. LA has unsuffixed Message and Severity columns, so those keys are PascalCase on the wire; casing unverified. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/managedInstances/databases",
    "category": "QueryStoreRuntimeStatistics",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-querystoreruntimestatistics/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/MANAGEDINSTANCES/CONTOSO-MI/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -74258,13 +74258,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Managed Instance database: resourceId .../MANAGEDINSTANCES/{mi}/DATABASES/{db}; ElasticPoolName not applicable.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Managed Instance database: resourceId .../MANAGEDINSTANCES/{mi}/DATABASES/{db}; ElasticPoolName not applicable.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/managedInstances/databases",
    "category": "QueryStoreWaitStatistics",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-querystorewaitstatistics/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/MANAGEDINSTANCES/CONTOSO-MI/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -74406,13 +74406,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Managed Instance database: resourceId .../MANAGEDINSTANCES/{mi}/DATABASES/{db}; ElasticPoolName not applicable.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Managed Instance database: resourceId .../MANAGEDINSTANCES/{mi}/DATABASES/{db}; ElasticPoolName not applicable.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/managedInstances/databases",
    "category": "SQLInsights",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-sqlinsights/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/MANAGEDINSTANCES/CONTOSO-MI/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -74516,13 +74516,13 @@
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs",
     "https://learn.microsoft.com/azure/azure-sql/database/intelligent-insights-use-diagnostics-log"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Managed Instance database: resourceId .../MANAGEDINSTANCES/{mi}/DATABASES/{db}; ElasticPoolName not applicable. Intelligent Insights: the dedicated doc shows LA-flavoured fragments (issueId_d, detections_s ...); detections/impact are JSON arrays (may be serialized as strings); \"intervalEndTme\" typo is as documented. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline. Managed Instance database: resourceId .../MANAGEDINSTANCES/{mi}/DATABASES/{db}; ElasticPoolName not applicable. Intelligent Insights: the dedicated doc shows LA-flavoured fragments (issueId_d, detections_s ...); detections/impact are JSON arrays (may be serialized as strings); \"intervalEndTme\" typo is as documented. evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "Deadlocks",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-deadlocks/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -74574,13 +74574,13 @@
    "sources": [
     "https://learn.microsoft.com/azure/azure-sql/database/metrics-diagnostic-telemetry-logging-streaming-export-configure#basic-logs"
    ],
-   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred."
+   "notes": "Microsoft documents only the AzureDiagnostics (LA) columns for this category. Wire shape inferred: top-level LogicalServerName/SubscriptionId/ResourceGroup + time/resourceId/category/operationName + properties{...} whose keys are the LA column names without the _s/_d/_t/_b suffix. This envelope is corroborated by real Synapse dedicated-SQL-pool records in the unofficial third-party sample-record copy (Synapse/SampleInputRecords), which share the SQL telemetry pipeline.  evidence=documented_schema refers to the documented field list (LA names); the de-suffixed wire key names and top-level placement are inferred. Evidence downgraded to inferred on re-check: the cited page lists only the Log Analytics AzureDiagnostics column names (with _s/_d type suffixes), so the suffix-free wire field names here are inferred, not documented."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "DevOpsOperationsAudit",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-devopsoperationsaudit/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/MASTER/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -74706,7 +74706,7 @@
     "https://learn.microsoft.com/azure/azure-sql/database/audit-log-format",
     "https://learn.microsoft.com/azure/azure-sql/database/auditing-overview"
    ],
-   "notes": "Auditing of Microsoft support operations. Same field set as SQLSecurityAuditEvents (audit-log-format) but category DevOpsOperationsAudit; emitted on the master database of the server. audit-log-format documents field names: blob (.xel) names and Event Hubs/Log Analytics names - but the latter column carries LA suffixes (action_id_s ...). On the Event Hub/storage wire the keys are the unsuffixed names inside properties (as in the blob column) plus class_type_description/securable_class_type/is_server_level_audit; corroborated by a real Synapse SQLSecurityAuditEvents record in the unofficial third-party sample-record copy (Synapse/SampleInputRecords/SynapseSQLSecurityAuditEventsSample.json)."
+   "notes": "Auditing of Microsoft support operations. Same field set as SQLSecurityAuditEvents (audit-log-format) but category DevOpsOperationsAudit; emitted on the master database of the server. audit-log-format documents field names: blob (.xel) names and Event Hubs/Log Analytics names - but the latter column carries LA suffixes (action_id_s ...). On the Event Hub/storage wire the keys are the unsuffixed names inside properties (as in the blob column) plus class_type_description/securable_class_type/is_server_level_audit; corroborated by a real Synapse SQLSecurityAuditEvents record in the unofficial third-party sample-record copy (Synapse/SampleInputRecords/SynapseSQLSecurityAuditEventsSample.json). Fields not on the cited pages (from observed exports or general knowledge; unverified): originalEventTimestamp, LogicalServerName, SubscriptionId, ResourceGroup, class_type_description. Evidence set to inferred on re-check: audit-log-format documents the audit field names (blob/.xel names, and Log Analytics names with _s/_d suffixes) but not how they are named or nested in an Event Hub record, so the wire shape here is inferred."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
@@ -75236,7 +75236,7 @@
    "resource_type": "Microsoft.Sql/servers/databases",
    "category": "SQLSecurityAuditEvents",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-sqlsecurityauditevents/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SQL/SERVERS/CONTOSO-SQL/DATABASES/SALESDB/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -75541,7 +75541,7 @@
     "https://learn.microsoft.com/azure/azure-sql/database/audit-log-format",
     "https://learn.microsoft.com/azure/azure-sql/database/auditing-overview"
    ],
-   "notes": "audit-log-format documents field names: blob (.xel) names and Event Hubs/Log Analytics names - but the latter column carries LA suffixes (action_id_s ...). On the Event Hub/storage wire the keys are the unsuffixed names inside properties (as in the blob column) plus class_type_description/securable_class_type/is_server_level_audit; corroborated by a real Synapse SQLSecurityAuditEvents record in the unofficial third-party sample-record copy (Synapse/SampleInputRecords/SynapseSQLSecurityAuditEventsSample.json). Requires SQL Auditing configured with Event Hub/Log Analytics target (it creates the diagnostic setting 'SQLSecurityAuditEvents_...'); auditing to a storage account writes .xel files to container sqldbauditlogs instead of JSON. succeeded/is_column_permission are strings 'true'/'false'. Extra top-level originalEventTimestamp."
+   "notes": "audit-log-format documents field names: blob (.xel) names and Event Hubs/Log Analytics names - but the latter column carries LA suffixes (action_id_s ...). On the Event Hub/storage wire the keys are the unsuffixed names inside properties (as in the blob column) plus class_type_description/securable_class_type/is_server_level_audit; corroborated by a real Synapse SQLSecurityAuditEvents record in the unofficial third-party sample-record copy (Synapse/SampleInputRecords/SynapseSQLSecurityAuditEventsSample.json). Requires SQL Auditing configured with Event Hub/Log Analytics target (it creates the diagnostic setting 'SQLSecurityAuditEvents_...'); auditing to a storage account writes .xel files to container sqldbauditlogs instead of JSON. succeeded/is_column_permission are strings 'true'/'false'. Extra top-level originalEventTimestamp. Evidence set to inferred on re-check: audit-log-format documents the audit field names (blob/.xel names, and Log Analytics names with _s/_d suffixes) but not how they are named or nested in an Event Hub record, so the wire shape here is inferred."
   },
   {
    "resource_type": "Microsoft.Sql/servers/databases",
@@ -75808,7 +75808,7 @@
    "resource_type": "Microsoft.Storage/storageAccounts/blobServices",
    "category": "StorageDelete",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "documented_sample",
    "storage_path": "insights-logs-storagedelete/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.STORAGE/STORAGEACCOUNTS/{name}/BLOBSERVICES/{blobservices}/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {...}, {...} ]}",
    "sample_record": {
@@ -76003,7 +76003,7 @@
    "resource_type": "Microsoft.Storage/storageAccounts/blobServices",
    "category": "StorageRead",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "documented_sample",
    "storage_path": "insights-logs-storageread/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.STORAGE/STORAGEACCOUNTS/{name}/BLOBSERVICES/{blobservices}/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {...}, {...} ]}",
    "sample_record": {
@@ -76198,7 +76198,7 @@
    "resource_type": "Microsoft.Storage/storageAccounts/blobServices",
    "category": "StorageWrite",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "documented_sample",
    "storage_path": "insights-logs-storagewrite/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.STORAGE/STORAGEACCOUNTS/{name}/BLOBSERVICES/{blobservices}/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {...}, {...} ]}",
    "sample_record": {
@@ -77045,7 +77045,7 @@
     "https://learn.microsoft.com/azure/storage/blobs/monitor-blob-storage-reference",
     "https://learn.microsoft.com/azure/azure-monitor/reference/tables/storagequeuelogs"
    ],
-   "notes": "Queue reference uses the same shared Storage log-field includes as Blob; JSON sample from the Blob reference adapted to a queue operation. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns."
+   "notes": "Queue reference uses the same shared Storage log-field includes as Blob; JSON sample from the Blob reference adapted to a queue operation. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns. Microsoft publishes this record as three JSON fragments (top-level fields, identity, properties) with example values; the sample joins them into one record."
   },
   {
    "resource_type": "Microsoft.Storage/storageAccounts/queueServices",
@@ -77235,7 +77235,7 @@
     "https://learn.microsoft.com/azure/storage/blobs/monitor-blob-storage-reference",
     "https://learn.microsoft.com/azure/azure-monitor/reference/tables/storagequeuelogs"
    ],
-   "notes": "Queue reference uses the same shared Storage log-field includes as Blob; JSON sample from the Blob reference adapted to a queue operation. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns."
+   "notes": "Queue reference uses the same shared Storage log-field includes as Blob; JSON sample from the Blob reference adapted to a queue operation. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns. Microsoft publishes this record as three JSON fragments (top-level fields, identity, properties) with example values; the sample joins them into one record."
   },
   {
    "resource_type": "Microsoft.Storage/storageAccounts/queueServices",
@@ -77425,7 +77425,7 @@
     "https://learn.microsoft.com/azure/storage/blobs/monitor-blob-storage-reference",
     "https://learn.microsoft.com/azure/azure-monitor/reference/tables/storagequeuelogs"
    ],
-   "notes": "Queue reference uses the same shared Storage log-field includes as Blob; JSON sample from the Blob reference adapted to a queue operation. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns."
+   "notes": "Queue reference uses the same shared Storage log-field includes as Blob; JSON sample from the Blob reference adapted to a queue operation. Azure Storage resource-log schema (shared across blob/queue/table/file via common include files). Top-level non-standard fields: schemaVersion, statusCode (int), statusText, uri, protocol, plus identity{type, tokenHash, authorization[], requester{}, delegatedResource{}} and properties{accountName, serviceType, serverLatencyMs, sizes, ...}. resourceId uses mixed-case ARM form (not upper-cased). LA resource-specific tables (StorageBlobLogs/StorageQueueLogs) flatten identity.requester.* to Requester* columns. Microsoft publishes this record as three JSON fragments (top-level fields, identity, properties) with example values; the sample joins them into one record."
   },
   {
    "resource_type": "Microsoft.Storage/storageAccounts/tableServices",
@@ -80028,7 +80028,7 @@
    "resource_type": "Microsoft.Synapse/workspaces/sqlPools",
    "category": "SQLSecurityAuditEvents",
    "export_mechanism": "Diagnostic settings (resource log)",
-   "evidence": "documented_schema",
+   "evidence": "inferred",
    "storage_path": "insights-logs-sqlsecurityauditevents/resourceId=/SUBSCRIPTIONS/{sub}/RESOURCEGROUPS/{rg}/PROVIDERS/MICROSOFT.SYNAPSE/WORKSPACES/CONTOSO-SYN/SQLPOOLS/SALESDW/y={yyyy}/m={MM}/d={dd}/h={HH}/m=00/PT1H.json",
    "event_hub_wrapper": "{\"records\":[ {record}, {record}, ... ]}",
    "sample_record": {
@@ -80334,7 +80334,7 @@
     "https://learn.microsoft.com/azure/azure-sql/database/audit-log-format",
     "https://learn.microsoft.com/azure/azure-sql/database/auditing-overview"
    ],
-   "notes": "audit-log-format documents field names: blob (.xel) names and Event Hubs/Log Analytics names - but the latter column carries LA suffixes (action_id_s ...). On the Event Hub/storage wire the keys are the unsuffixed names inside properties (as in the blob column) plus class_type_description/securable_class_type/is_server_level_audit; corroborated by a real Synapse SQLSecurityAuditEvents record in the unofficial third-party sample-record copy (Synapse/SampleInputRecords/SynapseSQLSecurityAuditEventsSample.json). Requires SQL Auditing configured with Event Hub/Log Analytics target (it creates the diagnostic setting 'SQLSecurityAuditEvents_...'); auditing to a storage account writes .xel files to container sqldbauditlogs instead of JSON. succeeded/is_column_permission are strings 'true'/'false'. Extra top-level originalEventTimestamp. For Synapse the real sample resourceId was the WORKSPACE (no /SQLPOOLS/ segment) even though the setting is on the pool; LogicalServerName = workspace; ResourceGroup = managed RG. Part of this shape was cross-checked against an unofficial third-party copy of Azure Monitor sample input records (not Microsoft documentation)."
+   "notes": "audit-log-format documents field names: blob (.xel) names and Event Hubs/Log Analytics names - but the latter column carries LA suffixes (action_id_s ...). On the Event Hub/storage wire the keys are the unsuffixed names inside properties (as in the blob column) plus class_type_description/securable_class_type/is_server_level_audit; corroborated by a real Synapse SQLSecurityAuditEvents record in the unofficial third-party sample-record copy (Synapse/SampleInputRecords/SynapseSQLSecurityAuditEventsSample.json). Requires SQL Auditing configured with Event Hub/Log Analytics target (it creates the diagnostic setting 'SQLSecurityAuditEvents_...'); auditing to a storage account writes .xel files to container sqldbauditlogs instead of JSON. succeeded/is_column_permission are strings 'true'/'false'. Extra top-level originalEventTimestamp. For Synapse the real sample resourceId was the WORKSPACE (no /SQLPOOLS/ segment) even though the setting is on the pool; LogicalServerName = workspace; ResourceGroup = managed RG. Part of this shape was cross-checked against an unofficial third-party copy of Azure Monitor sample input records (not Microsoft documentation). Evidence set to inferred on re-check: audit-log-format documents the audit field names (blob/.xel names, and Log Analytics names with _s/_d suffixes) but not how they are named or nested in an Event Hub record, so the wire shape here is inferred."
   },
   {
    "resource_type": "Microsoft.Synapse/workspaces/sqlPools",
