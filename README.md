@@ -10,7 +10,7 @@ menu bar) and as the browser-tab favicon (fixed colors, since favicons
 can't reference the page's own light/dark tokens).
 
 A small tag sits next to the wordmark in the menu bar, reading the
-current [`VERSION`](VERSION) (`v1.7.1` as of this line) — this
+current [`VERSION`](VERSION) (`v1.7.2` as of this line) — this
 merge's own version, distinct from any individual source repo's (the
 vendored `threat-detection/` source already has its own `VERSION`/
 `CHANGELOG.md`, tracking that upstream project independently). Cat Scan
@@ -5202,6 +5202,43 @@ clean):
   link in the imported coverage matrices is dead (an Alerts Management
   REST API page); the importer drops it until the baseline itself is
   corrected.
+
+`1.7.2` (PATCH - four more check iterations over the Cloud Logs export
+samples, each from a different angle, fixing what each found, until
+every check came back clean):
+
+1. **Structure vs. sample.** Each sample's `resourceId` and storage path
+   checked against its row's resource type, its field list against the
+   record itself, and declared field types against the values shown. 34
+   declared types contradicted the sample (`object` for what is an
+   array, for example) and were corrected; 10 field names carried a
+   stray `None.` prefix and 5 a meaningless `properties....`; the
+   PostgreSQL `serversv2` sample used the `serverGroupsv2` resource type
+   (Microsoft documents them separately); and five notes still said the
+   catalogue wraps category names in backticks, which stopped being true
+   in `1.7.1`.
+2. **Samples vs. their cited pages.** Every page a "documented" row cites
+   was fetched and the sample's field names looked up on it. The 14 SQL
+   Database/Managed Instance diagnostic rows (QueryStore, waits, errors,
+   timeouts, blocks, deadlocks, SQLInsights, AutomaticTuning,
+   ResourceUsageStats) had been labelled `documented_schema`, but their
+   page lists only the Log Analytics column names (`query_hash_s` and
+   so on); the suffix-free wire names are an inference, so they are now
+   `inferred`. Rows whose fields are partly missing from their cited
+   pages now list those fields in their notes.
+3. **Consistency.** Notes checked against evidence labels, and the same
+   category on sibling resource types compared. Event Grid topics'
+   PublishFailures moves to `documented_schema` (Microsoft only samples
+   DeliveryFailures); the five rows resting on SQL's audit-log-format
+   page become `inferred` for the same reason as the SQL rows above; and
+   the 15 storage StorageRead/Write/Delete rows, which all cite the same
+   published record, now carry the same label and a note that it is
+   published as three fragments.
+4. **Confirmation.** All audits, the cited-page check and a click-through
+   of every Cloud Logs detail view and coverage-matrix cell, rerun clean.
+
+Net evidence counts, from 127 / 109 / 710 when the samples were added:
+`documented_sample` 129, `documented_schema` 88, `inferred` 729.
 
 ## Structure
 
